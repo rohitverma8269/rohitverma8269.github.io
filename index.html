@@ -548,6 +548,11 @@
     section {
       padding: 68px 0;
       border-top: 1px solid var(--border);
+      scroll-margin-top: 76px;
+    }
+
+    #shorts {
+      scroll-margin-top: 92px;
     }
 
     section.alt-band {
@@ -2015,9 +2020,13 @@
       const h = document.documentElement.scrollHeight - window.innerHeight;
       scrollBar.style.width = h > 0 ? `${Math.min(100, (window.scrollY / h) * 100)}%` : "0%";
       let current = "";
-      sections.forEach(sec => {
-        if (window.scrollY >= sec.offsetTop - 130) current = sec.id;
-      });
+      if (h > 0 && window.scrollY >= h - 60) {
+        current = "contact";
+      } else {
+        sections.forEach(sec => {
+          if (window.scrollY >= sec.offsetTop - 130) current = sec.id;
+        });
+      }
       navAnchors.forEach(a => {
         a.classList.toggle("active", a.getAttribute("href") === `#${current}`);
       });
