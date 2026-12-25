@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rohit Verma — Video Editor & Social Media Executive</title>
+  <meta name="description" content="Resume and video editing portfolio of Rohit Verma — Video Editor, Social Media Executive, and MBA in Media Management from Bhopal." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #09090b;
+      --bg-card: #131318;
+      --bg-card-hover: #191921;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-hover: rgba(255, 255, 255, 0.18);
+      --text: #f4f4f6;
+      --text-secondary: #a1a1aa;
+      --text-muted: #71717a;
+      --accent: #6ee7b7;
+      --accent-soft: rgba(110, 231, 183, 0.1);
+      --accent-border: rgba(110, 231, 183, 0.28);
+      --ig: #e1306c;
+      --ig-soft: rgba(225, 48, 108, 0.12);
+      --ig-border: rgba(225, 48, 108, 0.28);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --max-w: 1120px;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(900px 420px at 50% -120px, rgba(110, 231, 183, 0.09), transparent 65%),
+        radial-gradient(600px 360px at 85% 22%, rgba(99, 102, 241, 0.05), transparent 70%),
+        var(--bg);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+      background-size: 28px 28px;
+      mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 30%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 30%, transparent 100%);
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(9, 9, 11, 0.8);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      font-size: 0.96rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px rgba(110, 231, 183, 0.7);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover { color: var(--text); }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: #052e16 !important;
+      background: var(--accent);
+      border-radius: var(--radius-sm);
+    }
+
+    .menu-btn {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 7px 10px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero { padding: 84px 0 60px; }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      margin-bottom: 22px;
+    }
+
+    .status-pulse {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      animation: pulse 2.2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.82); }
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 6vw, 4.3rem);
+      font-weight: 700;
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(135deg, #f4f4f6 35%, #6ee7b7 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-role {
+      font-size: clamp(1.08rem, 2.2vw, 1.32rem);
+      font-weight: 500;
+      color: var(--text);
+      margin-bottom: 14px;
+    }
+
+    .hero-sub {
+      font-size: clamp(0.95rem, 1.7vw, 1.06rem);
+      color: var(--text-secondary);
+      max-width: 700px;
+      line-height: 1.7;
+      margin-bottom: 28px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      max-width: 740px;
+      margin-bottom: 28px;
+    }
+
+    .stat-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .stat-num {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: var(--radius-sm);
+      font-size: 0.92rem;
+      font-weight: 500;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary { background: var(--accent); color: #052e16; }
+    .btn-primary:hover { opacity: 0.92; transform: translateY(-2px); }
+
+    .btn-secondary {
+      background: var(--bg-card);
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .btn-secondary:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-hover);
+      transform: translateY(-2px);
+    }
+
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    .meta-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+    }
+
+    .meta-chip svg { width: 14px; height: 14px; color: var(--accent); }
+
+    /* Sections */
+    section { padding: 58px 0; border-top: 1px solid var(--border); }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+
+    .section-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(1.45rem, 3vw, 2rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+    }
+
+    .section-desc {
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+      max-width: 580px;
+      margin-top: 6px;
+    }
+
+    /* Filter tabs */
+    .filter-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+
+    .filter-btn {
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 0.81rem;
+      font-family: var(--font-sans);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .filter-btn:hover { color: var(--text); border-color: var(--border-hover); }
+
+    .filter-btn.active {
+      background: var(--text);
+      color: #09090b;
+      border-color: var(--text);
+      font-weight: 600;
+    }
+
+    /* Video Grid */
+    .videos-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .video-card {
+      display: flex;
+      flex-direction: column;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+    }
+
+    .video-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-border);
+      background: var(--bg-card-hover);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #0d0d12;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .video-card:hover .thumb-wrap img { transform: scale(1.04); }
+
+    .play-overlay {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.15));
+    }
+
+    .play-btn {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: rgba(110, 231, 183, 0.92);
+      color: #052e16;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      transition: transform 0.2s ease;
+    }
+
+    .video-card:hover .play-btn { transform: scale(1.1); }
+
+    .thumb-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      font-family: var(--font-mono);
+      font-size: 0.69rem;
+      font-weight: 500;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: rgba(9, 9, 11, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #fff;
+      backdrop-filter: blur(6px);
+    }
+
+    .video-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .video-title {
+      font-size: 0.96rem;
+      font-weight: 600;
+      line-height: 1.4;
+      letter-spacing: -0.01em;
+      margin-bottom: 10px;
+      flex-grow: 1;
+    }
+
+    .video-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .action-btn {
+      background: none;
+      border: none;
+      padding: 0;
+      font: inherit;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+    }
+
+    .action-btn:hover { text-decoration: underline; }
+
+    .ext-link {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .ext-link:hover { color: var(--text); }
+
+    /* Instagram Reels Grid */
+    .reels-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .reel-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 18px;
+      border-radius: var(--radius-md);
+      background:
+        linear-gradient(160deg, rgba(225, 48, 108, 0.12), rgba(19, 19, 24, 0.95) 60%);
+      border: 1px solid var(--ig-border);
+      min-height: 168px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .reel-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(225, 48, 108, 0.55);
+    }
+
+    .reel-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .reel-tag {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: #fb7185;
+      background: var(--ig-soft);
+      border: 1px solid var(--ig-border);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .reel-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .reel-sub {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+
+    .reel-cta {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: #fda4af;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* Experience Timeline */
+    .timeline { display: grid; gap: 16px; }
+
+    .exp-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px 26px;
+    }
+
+    .exp-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .exp-role { font-size: 1.12rem; font-weight: 600; }
+
+    .exp-date {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .exp-company { font-size: 0.94rem; color: var(--text); margin-bottom: 10px; font-weight: 500; }
+    .exp-desc { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.68; }
+
+    /* Skills & Education */
+    .two-col { display: grid; grid-template-columns: 1.35fr 1fr; gap: 18px; }
+    .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+
+    .skill-group, .edu-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+
+    .skill-group h3, .edu-card h3 {
+      font-size: 0.86rem;
+      font-family: var(--font-mono);
+      color: var(--accent);
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tag {
+      font-size: 0.8rem;
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      padding: 5px 10px;
+      border-radius: 7px;
+    }
+
+    .edu-degree { font-size: 1.12rem; font-weight: 600; margin-bottom: 6px; }
+    .edu-school { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 14px; }
+    .edu-status {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    /* Links & Socials */
+    .links-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+
+    .link-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 18px 20px;
+      border-radius: var(--radius-md);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+    .link-card:hover { background: var(--bg-card-hover); border-color: var(--accent-border); transform: translateY(-2px); }
+
+    .link-card-left { display: flex; align-items: center; gap: 14px; min-width: 0; }
+    .link-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+    .link-label { font-weight: 600; font-size: 0.96rem; }
+    .link-meta { font-size: 0.8rem; color: var(--text-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+    .social-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+
+    .social-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 18px 20px;
+      border-radius: var(--radius-md);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      width: 100%;
+      text-align: left;
+      font: inherit;
+      color: inherit;
+      transition: all 0.2s ease;
+    }
+    .social-card:hover { background: var(--bg-card-hover); border-color: var(--border-hover); transform: translateY(-2px); }
+    .social-card svg { width: 20px; height: 20px; color: var(--accent); flex-shrink: 0; }
+    .social-name { font-weight: 600; font-size: 0.92rem; }
+    .social-handle { font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); word-break: break-all; }
+
+    /* Modal Player */
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(0, 0, 0, 0.84);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal.open { display: flex; }
+
+    .modal-inner {
+      width: 100%;
+      max-width: 880px;
+      background: #111116;
+      border: 1px solid var(--border-hover);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-title { font-size: 0.95rem; font-weight: 600; }
+
+    .modal-close {
+      background: rgba(255, 255, 255, 0.08);
+      border: none;
+      color: #fff;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1.1rem;
+    }
+
+    .modal-frame {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #000;
+    }
+    .modal-frame iframe { width: 100%; height: 100%; border: 0; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0 44px;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+    }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      padding: 11px 16px;
+      border-radius: var(--radius-sm);
+      background: #18181f;
+      border: 1px solid var(--accent-border);
+      color: var(--text);
+      font-size: 0.84rem;
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all 0.22s ease;
+      z-index: 300;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 960px) {
+      .videos-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .reels-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .two-col { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 640px) {
+      .hero { padding: 56px 0 40px; }
+      .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .videos-grid, .reels-grid, .links-grid, .social-grid, .skills-grid { grid-template-columns: 1fr; }
+      .menu-btn { display: inline-flex; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 20px 24px;
+        background: rgba(9, 9, 11, 0.97);
+        border-bottom: 1px solid var(--border);
+      }
+      .nav-links.open { display: flex; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="nav-wrap">
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Rohit Verma</span>
+      </a>
+      <button class="menu-btn" id="menu-btn" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#videos">YouTube Work</a></li>
+        <li><a href="#reels">School Reels</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#socials" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" style="border-top: none;">
+      <div class="container">
+        <div class="status-pill">
+          <span class="status-pulse" aria-hidden="true"></span>
+          <span>MBA in Media Management · Bhopal, India</span>
+        </div>
+        <h1><span>Rohit Verma</span></h1>
+        <p class="hero-role">Video Editor / Social Media Executive</p>
+        <p class="hero-sub">
+          A passionate and driven MBA graduate specializing in Media Management with hands-on experience in journalism, team leadership, and digital content creation. Managed growing YouTube channels and multi-platform news and brand campaigns with strong communication and content strategy skills.
+        </p>
+
+        <div class="hero-stats">
+          <div class="stat-box">
+            <div class="stat-num">15+</div>
+            <div class="stat-label">YouTube Videos &amp; Shorts</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">7</div>
+            <div class="stat-label">School Campaign Reels</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">3</div>
+            <div class="stat-label">YouTube Channels</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">2+ Yrs</div>
+            <div class="stat-label">Media Experience</div>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#videos" class="btn btn-primary">Watch Video Portfolio</a>
+          <a href="#reels" class="btn btn-secondary">School Reels (7)</a>
+          <a href="#socials" class="btn btn-secondary">Hire / Contact Me</a>
+        </div>
+
+        <div class="hero-meta">
+          <a class="meta-chip" href="tel:+918269248330">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>+91 8269248330</span>
+          </a>
+          <a class="meta-chip" href="mailto:rohitverma90394871@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+            <span>rohitverma90394871@gmail.com</span>
+          </a>
+          <span class="meta-chip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Neelbad, Bhopal</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- YouTube Video Portfolio -->
+    <section id="videos">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">01 / Video Editing Portfolio</span>
+            <h2 class="section-title">YouTube Videos &amp; Shorts</h2>
+            <p class="section-desc">Explainers, investigative stories, news bulletins, and viral shorts across The Global Blink, The Sach Talks, and DoorDrasti News. Click any video to watch directly.</p>
+          </div>
+          <div class="filter-tabs" id="filter-tabs" role="tablist"></div>
+        </div>
+        <div class="videos-grid" id="videos-grid"></div>
+      </div>
+    </section>
+
+    <!-- Instagram Reels (The Pratinav School) -->
+    <section id="reels">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">02 / Social Media &amp; Branding</span>
+            <h2 class="section-title">The Pratinav School — Instagram Reels</h2>
+            <p class="section-desc">Selected Instagram Reels produced for school branding, student engagement, and targeted social media outreach (July 2024 – August 2026).</p>
+          </div>
+        </div>
+        <div class="reels-grid" id="reels-grid"></div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">03 / Experience</span>
+            <h2 class="section-title">Work Experience</h2>
+          </div>
+        </div>
+        <div class="timeline">
+          <article class="exp-card">
+            <div class="exp-top">
+              <h3 class="exp-role">Social Media Executive</h3>
+              <span class="exp-date">June 2026 – Present</span>
+            </div>
+            <div class="exp-company">DoorDrasti News (Dizidrashti Media Network Pvt. Ltd.)</div>
+            <p class="exp-desc">Reporting directly to the Creative Director, editing video content for digital, television, and commercial platforms, and managing daily news and social media distribution.</p>
+          </article>
+          <article class="exp-card">
+            <div class="exp-top">
+              <h3 class="exp-role">Social Media Executive</h3>
+              <span class="exp-date">July 2024 – August 2026</span>
+            </div>
+            <div class="exp-company">The Pratinav School</div>
+            <p class="exp-desc">Handling social media profiles, creating content, running targeted outreach, and managing the overall online presence and branding for the school.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Education -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">04 / Expertise</span>
+            <h2 class="section-title">Key Skills &amp; Education</h2>
+          </div>
+        </div>
+        <div class="two-col">
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h3>Video Editing &amp; Production</h3>
+              <div class="tags">
+                <span class="tag">Video Editing</span>
+                <span class="tag">YouTube Video Editor</span>
+                <span class="tag">Content Creation</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3>Software Tools</h3>
+              <div class="tags">
+                <span class="tag">Adobe Premiere</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3>Digital &amp; Technical</h3>
+              <div class="tags">
+                <span class="tag">SEO</span>
+                <span class="tag">AI Tools Understanding</span>
+                <span class="tag">Graphic Design</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3>Management &amp; Strategy</h3>
+              <div class="tags">
+                <span class="tag">Team Management</span>
+                <span class="tag">Digital Media Strategy</span>
+                <span class="tag">Social Media &amp; Branding</span>
+              </div>
+            </div>
+          </div>
+          <div class="edu-card">
+            <h3>Education</h3>
+            <div class="edu-degree">MBA in Media Management</div>
+            <p class="edu-school">Makhanlal Chaturvedi National University of Journalism and Communication, Bhopal</p>
+            <span class="edu-status">Completed</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Links & Channels -->
+    <section id="resume-links">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">05 / Channels &amp; Links</span>
+            <h2 class="section-title">Direct Channel &amp; Resume Links</h2>
+          </div>
+        </div>
+        <div class="links-grid">
+          <a class="link-card" href="https://www.youtube.com/@DoorDrastiNewsmp/shorts" target="_blank" rel="noopener noreferrer">
+            <div class="link-card-left">
+              <div class="link-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+              </div>
+              <div style="min-width:0;">
+                <div class="link-label">DoorDrasti News Shorts</div>
+                <div class="link-meta">youtube.com/@DoorDrastiNewsmp/shorts</div>
+              </div>
+            </div>
+            <span>↗</span>
+          </a>
+          <a class="link-card" href="mailto:rohitverma90394871@gmail.com?subject=Resume%20PDF%20Request%20-%20Rohit%20Verma">
+            <div class="link-card-left">
+              <div class="link-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+              </div>
+              <div style="min-width:0;">
+                <div class="link-label">Request Full Resume PDF</div>
+                <div class="link-meta">rohitverma90394871@gmail.com</div>
+              </div>
+            </div>
+            <span>↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Socials -->
+    <section id="socials">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">06 / Connect</span>
+            <h2 class="section-title">Contact Information</h2>
+            <p class="section-desc">Click phone or email to copy instantly.</p>
+          </div>
+        </div>
+        <div class="social-grid">
+          <button type="button" class="social-card" data-copy="+91 8269248330">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <div>
+              <div class="social-name">Phone / WhatsApp</div>
+              <div class="social-handle">+91 8269248330</div>
+            </div>
+          </button>
+          <button type="button" class="social-card" data-copy="rohitverma90394871@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+            <div>
+              <div class="social-name">Email</div>
+              <div class="social-handle">rohitverma90394871@gmail.com</div>
+            </div>
+          </button>
+          <a class="social-card" href="https://maps.google.com/?q=Neelbad+Bhopal" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              <div class="social-name">Location</div>
+              <div class="social-handle">Neelbad, Bhopal, MP</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Rohit Verma. All rights reserved.</span>
+      <span>Video Editor &amp; Social Media Executive · Bhopal</span>
+    </div>
+  </footer>
+
+  <!-- Lightbox Video Player -->
+  <div class="modal" id="video-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-inner">
+      <div class="modal-head">
+        <div class="modal-title" id="modal-title">Playing Video</div>
+        <button class="modal-close" id="modal-close" aria-label="Close video">×</button>
+      </div>
+      <div class="modal-frame" id="modal-frame"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const VIDEOS = [
+      // The Global Blink (5)
+      { id: "sCSk1TkwmVE", title: "Delhi की सफाई का सच क्या है?", channel: "The Global Blink", type: "video" },
+      { id: "uNsRZjDkynY", title: "BRICS Pay kya hai?", channel: "The Global Blink", type: "video" },
+      { id: "yzOZDTrzDVw", title: "Nishant Kumar Ko Itni Badi Post Kyun Mili?", channel: "The Global Blink", type: "video" },
+      { id: "h41FKGfaqMA", title: "Lakshmir Bhandar Scheme vs Corruption | 2026 में कौन जीतेगा?", channel: "The Global Blink", type: "video" },
+      { id: "xL4bVbk-WWQ", title: "37 Indian Ships Stuck — ₹2,000 का Cylinder!", channel: "The Global Blink", type: "video" },
+      // The Sach Talks (2)
+      { id: "vNh-wNAYQsA", title: "आखिर क्यों झुके मोदी? | 12 घंटे में बदल गया पूरा खेल!", channel: "The Sach Talks", type: "video" },
+      { id: "Ax6o19YsKmM", title: "Bihar Orchestra Culture का सबसे काला सच | Operation Red Light", channel: "The Sach Talks", type: "video" },
+      // DoorDrasti News Videos (4)
+      { id: "VczDS1zizsY", title: "उज्जैन में आसाराम बापू की तबीयत बिगड़ी, पंचकर्म उपचार टला", channel: "DoorDrasti News", type: "video" },
+      { id: "oLZ2Se5xdKY", title: "भोपाल में ओबीसी आरक्षण को लेकर प्रदर्शन जारी | नियुक्तियों की मांग तेज 🚨", channel: "DoorDrasti News", type: "video" },
+      { id: "TdtxGWtKVyw", title: "MP पंचायत चुनाव 2027: अप्रैल-मई में वोटिंग के संकेत", channel: "DoorDrasti News", type: "video" },
+      { id: "IgznZKmu7wE", title: "सिवनी में सहायक आयुक्त लालजीराम मीणा पर अभद्रता का आरोप", channel: "DoorDrasti News", type: "video" },
+      // DoorDrasti News Popular Shorts (4)
+      { id: "AT6LoGGVu1E", title: "मऊगंज में सैकड़ों गाड़ियों के काफिले संग पहुंचे अजय सिंह राहुल! 21 व्यापारियों ने छोड़ी भाजपा", channel: "Shorts", type: "short" },
+      { id: "Sms8q4At4dY", title: "वंदे भारत एक्सप्रेस के दरवाजे पर खड़ी होकर सिगरेट पी रही हैं लड़कियां! कानपुर का वीडियो वायरल", channel: "Shorts", type: "short" },
+      { id: "fHdi9HoN99w", title: "ग्वालियर को मिली बड़ी सौगात! केंद्रीय गृह मंत्री अमित शाह ने किया टेलीकॉम हब का भूमिपूजन", channel: "Shorts", type: "short" },
+      { id: "EWvbTR7prKE", title: "गांवों और बस्तियों में घर-घर जाकर होगी कैंसर की जांच! डॉ. अभिजीत देशमुख की शानदार पहल", channel: "Shorts", type: "short" }
+    ];
+
+    const SCHOOL_REELS = [
+      { label: "Reel #01", subtitle: "The Pratinav School · Campaign Edit", url: "https://www.instagram.com/reel/DcGGD3vNZtn/" },
+      { label: "Reel #02", subtitle: "The Pratinav School · Social Reel", url: "https://www.instagram.com/reel/DcBqOIxybnY/" },
+      { label: "Reel #03", subtitle: "The Pratinav School · Branding Content", url: "https://www.instagram.com/reel/DW1bU_PEtjF/" },
+      { label: "Reel #04", subtitle: "The Pratinav School · Event / Highlight", url: "https://www.instagram.com/reel/DPfbHpQCLs1/" },
+      { label: "Reel #05", subtitle: "The Pratinav School · Outreach Reel", url: "https://www.instagram.com/reel/DbsRfnjNCOx/" },
+      { label: "Reel #06", subtitle: "The Pratinav School · Creative Edit", url: "https://www.instagram.com/reel/DUpB7QQCHOk/" },
+      { label: "Reel #07", subtitle: "The Pratinav School · Featured Reel", url: "https://www.instagram.com/reel/DPvCfWyCIfE/" }
+    ];
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => t.classList.remove("show"), 2200);
+    }
+
+    function openVideoModal(id, title) {
+      const modal = document.getElementById("video-modal");
+      document.getElementById("modal-title").textContent = title;
+      document.getElementById("modal-frame").innerHTML =
+        `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+      modal.classList.add("open");
+    }
+
+    function closeVideoModal() {
+      const modal = document.getElementById("video-modal");
+      modal.classList.remove("open");
+      document.getElementById("modal-frame").innerHTML = "";
+    }
+
+    function renderVideos(filter = "All") {
+      const grid = document.getElementById("videos-grid");
+      const items = filter === "All" ? VIDEOS : VIDEOS.filter(v => v.channel === filter);
+      grid.innerHTML = items.map(v => {
+        const watchUrl = v.type === "short"
+          ? `https://www.youtube.com/shorts/${v.id}`
+          : `https://youtu.be/${v.id}`;
+        const thumb = `https://img.youtube.com/vi/${v.id}/hqdefault.jpg`;
+        return `
+          <article class="video-card">
+            <div class="thumb-wrap" data-play="${v.id}" data-title="${v.title.replace(/"/g, '&quot;')}">
+              <img src="${thumb}" alt="${v.title.replace(/"/g, '&quot;')}" loading="lazy" />
+              <div class="play-overlay">
+                <div class="play-btn" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                </div>
+              </div>
+              <span class="thumb-badge">${v.channel}</span>
+            </div>
+            <div class="video-body">
+              <h3 class="video-title">${v.title}</h3>
+              <div class="video-actions">
+                <button type="button" class="action-btn" data-play="${v.id}" data-title="${v.title.replace(/"/g, '&quot;')}">▶ Play Video</button>
+                <a class="ext-link" href="${watchUrl}" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function initFilters() {
+      const tabs = document.getElementById("filter-tabs");
+      const cats = ["All", "The Global Blink", "The Sach Talks", "DoorDrasti News", "Shorts"];
+      tabs.innerHTML = cats.map((c, i) => `
+        <button class="filter-btn ${i === 0 ? "active" : ""}" data-cat="${c}" role="tab" aria-selected="${i === 0}">${c}</button>
+      `).join("");
+
+      tabs.addEventListener("click", e => {
+        const btn = e.target.closest(".filter-btn");
+        if (!btn) return;
+        tabs.querySelectorAll(".filter-btn").forEach(b => {
+          b.classList.remove("active");
+          b.setAttribute("aria-selected", "false");
+        });
+        btn.classList.add("active");
+        btn.setAttribute("aria-selected", "true");
+        renderVideos(btn.dataset.cat);
+      });
+    }
+
+    function renderReels() {
+      document.getElementById("reels-grid").innerHTML = SCHOOL_REELS.map(r => `
+        <a class="reel-card" href="${r.url}" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="reel-top">
+              <span class="reel-tag">Instagram Reel</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fb7185" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fb7185" stroke="none"/></svg>
+            </div>
+            <div class="reel-title">${r.label}</div>
+            <div class="reel-sub">${r.subtitle}</div>
+          </div>
+          <div class="reel-cta">Watch on Instagram ↗</div>
+        </a>
+      `).join("");
+    }
+
+    document.addEventListener("click", e => {
+      const playEl = e.target.closest("[data-play]");
+      if (playEl) {
+        openVideoModal(playEl.dataset.play, playEl.dataset.title);
+        return;
+      }
+      const copyEl = e.target.closest("[data-copy]");
+      if (copyEl) {
+        const val = copyEl.dataset.copy;
+        navigator.clipboard?.writeText(val).then(
+          () => showToast(`Copied: ${val}`),
+          () => showToast(val)
+        );
+      }
+    });
+
+    document.getElementById("modal-close").addEventListener("click", closeVideoModal);
+    document.getElementById("video-modal").addEventListener("click", e => {
+      if (e.target.id === "video-modal") closeVideoModal();
+    });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeVideoModal(); });
+
+    const menuBtn = document.getElementById("menu-btn");
+    const navLinks = document.getElementById("nav-links");
+    menuBtn.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(open));
+    });
+    navLinks.addEventListener("click", e => {
+      if (e.target.tagName === "A") {
+        navLinks.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    initFilters();
+    renderVideos();
+    renderReels();
+  </script>
+</body>
+</html>
