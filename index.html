@@ -401,17 +401,17 @@
     .monitor-stage {
       position: relative;
       max-width: 1180px;
-      margin: 4px auto 24px;
-      padding-top: 92px;
+      margin: 2px auto 14px;
+      padding-top: 84px;
     }
 
     .hero-watermark {
       position: absolute;
-      top: -4px;
+      top: -6px;
       left: 50%;
       transform: translateX(-50%);
       font-family: var(--font-display);
-      font-size: clamp(3.6rem, 11vw, 8.8rem);
+      font-size: clamp(3.6rem, 10.6vw, 8.4rem);
       line-height: 0.88;
       letter-spacing: 0.07em;
       background: linear-gradient(180deg, rgba(79, 70, 229, 0.34) 0%, rgba(37, 99, 235, 0.16) 76%, rgba(79, 70, 229, 0.04) 100%);
@@ -3095,16 +3095,17 @@
     // Render 9:16 Viral Shorts & Reels (Real Full-HD Shorts + Real Saved IG Reel Covers!)
     function renderV916(cat = "All") {
       const list = cat === "All" ? V916_ITEMS : V916_ITEMS.filter(x => x.kind === cat);
-      document.getElementById("v916-grid").innerHTML = list.map(v => {
+      document.getElementById("v916-grid").innerHTML = list.map((v, idx) => {
         const isShort = v.mode === "short";
+        const loadAttr = idx < 8 ? "eager" : "lazy";
         const url = isShort ? `https://www.youtube.com/shorts/${v.id}` : `https://www.instagram.com/reel/${v.id}/`;
         const imgTag = isShort
           ? `<img src="https://i.ytimg.com/vi/${v.id}/oar2.jpg"
                   onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.id}/frame0.jpg';"
-                  alt="${esc(v.title)}" loading="lazy" />`
+                  alt="${esc(v.title)}" loading="${loadAttr}" />`
           : `<img src="reels/${v.id}.jpg"
                   onerror="this.style.display='none';"
-                  alt="${esc(v.title)}" loading="lazy" />`;
+                  alt="${esc(v.title)}" loading="${loadAttr}" />`;
 
         return `
           <article class="v916-card">
