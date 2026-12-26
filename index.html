@@ -23,41 +23,35 @@
 
   <style>
     /* ==========================================================================
-       UPGRADED LUMINOUS AURORA EDITORIAL SYSTEM (YASH FORMAT × NEXT-LEVEL UI)
+       LUMINOUS AURORA EDITORIAL SYSTEM — PIXEL-AUDITED DESKTOP & MOBILE UI
        ========================================================================== */
     :root {
       --bg-root: #f6f8ff;
-      --hero-g1: #d8ecff;
-      --hero-g2: #e7e5ff;
+      --hero-g1: #d9ecff;
+      --hero-g2: #e8e6ff;
       --hero-g3: #f6f8ff;
-      --sec-a: #f0f4fd;
+      --sec-a: #eff3fc;
       --sec-b: #f8faff;
-      --sec-c: #eef2fb;
+      --sec-c: #ebf0fb;
 
       --card: #ffffff;
-      --card-subtle: #f8fafc;
-      --glass: rgba(255, 255, 255, 0.84);
-      --glass-strong: rgba(255, 255, 255, 0.94);
+      --card-subtle: #f4f7fc;
+      --glass: rgba(255, 255, 255, 0.85);
+      --glass-strong: rgba(255, 255, 255, 0.95);
 
       --text: #0f172a;
       --text-sub: #475569;
       --text-muted: #64748b;
 
-      --border: rgba(15, 23, 42, 0.085);
-      --border-strong: rgba(15, 23, 42, 0.15);
+      --border: rgba(15, 23, 42, 0.09);
+      --border-strong: rgba(15, 23, 42, 0.16);
       --grid-line: rgba(79, 70, 229, 0.065);
-
-      --watermark-fill: rgba(255, 255, 255, 0.92);
-      --watermark-stroke: #ffffff;
-      --watermark-shadow: 0 18px 46px rgba(79, 70, 229, 0.14);
 
       --indigo: #4f46e5;
       --indigo-dark: #4338ca;
-      --indigo-soft: #eef2ff;
-      --indigo-border: #c7d2fe;
+      --indigo-soft: #e0e7ff;
+      --indigo-border: #a5b4fc;
 
-      --blue: #2563eb;
-      --cyan: #0891b2;
       --emerald: #059669;
       --emerald-soft: #d1fae5;
       --emerald-border: #6ee7b7;
@@ -67,15 +61,15 @@
       --cta-bg: #0f172a;
       --cta-fg: #ffffff;
 
-      --shadow-sm: 0 4px 16px rgba(15, 23, 42, 0.05);
-      --shadow-card: 0 16px 40px -8px rgba(30, 41, 59, 0.08), 0 2px 6px rgba(15, 23, 42, 0.03);
-      --shadow-hover: 0 24px 54px -10px rgba(79, 70, 229, 0.18), 0 6px 16px rgba(15, 23, 42, 0.05);
-      --shadow-monitor: 0 38px 95px -12px rgba(15, 23, 42, 0.36), 0 14px 32px rgba(15, 23, 42, 0.2);
+      --shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.05);
+      --shadow-card: 0 14px 36px -8px rgba(30, 41, 59, 0.08), 0 2px 6px rgba(15, 23, 42, 0.03);
+      --shadow-hover: 0 22px 48px -10px rgba(79, 70, 229, 0.18), 0 6px 16px rgba(15, 23, 42, 0.05);
+      --shadow-monitor: 0 32px 80px -12px rgba(15, 23, 42, 0.34), 0 12px 26px rgba(15, 23, 42, 0.18);
 
       --r-sm: 12px;
       --r-md: 20px;
-      --r-lg: 28px;
-      --r-xl: 36px;
+      --r-lg: 26px;
+      --r-xl: 30px;
       --max-w: 1240px;
 
       --font-display: 'Bebas Neue', Impact, sans-serif;
@@ -95,8 +89,8 @@
 
       --card: #121624;
       --card-subtle: #191f31;
-      --glass: rgba(18, 22, 36, 0.84);
-      --glass-strong: rgba(15, 19, 31, 0.94);
+      --glass: rgba(18, 22, 36, 0.86);
+      --glass-strong: rgba(15, 19, 31, 0.95);
 
       --text: #f8fafc;
       --text-sub: #cbd5e1;
@@ -106,14 +100,10 @@
       --border-strong: rgba(255, 255, 255, 0.2);
       --grid-line: rgba(129, 140, 248, 0.075);
 
-      --watermark-fill: rgba(255, 255, 255, 0.05);
-      --watermark-stroke: rgba(255, 255, 255, 0.12);
-      --watermark-shadow: none;
-
       --indigo: #818cf8;
       --indigo-dark: #6366f1;
-      --indigo-soft: rgba(99, 102, 241, 0.18);
-      --indigo-border: rgba(129, 140, 248, 0.36);
+      --indigo-soft: rgba(99, 102, 241, 0.2);
+      --indigo-border: rgba(129, 140, 248, 0.4);
 
       --emerald: #34d399;
       --emerald-soft: rgba(16, 185, 129, 0.16);
@@ -122,7 +112,7 @@
       --cta-bg: #f8fafc;
       --cta-fg: #080a11;
 
-      --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.35);
+      --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.35);
       --shadow-card: 0 18px 42px rgba(0, 0, 0, 0.45);
       --shadow-hover: 0 26px 56px rgba(99, 102, 241, 0.25);
     }
@@ -158,7 +148,6 @@
       padding: 0 24px;
     }
 
-    /* Top Reading Progress Bar */
     .scroll-bar {
       position: fixed;
       top: 0;
@@ -170,14 +159,14 @@
     }
 
     /* ==========================================================================
-       1. FLOATING PILL DOCK NAVIGATION (YASH FORMAT, REFINED GLASS UI)
+       1. FLOATING PILL DOCK NAVIGATION (ZERO MOBILE OVERFLOW)
        ========================================================================== */
     .main-nav {
       position: sticky;
       top: 0;
       z-index: 130;
-      padding: 14px 0;
-      transition: padding 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+      padding: 12px 0;
+      transition: padding 0.22s ease, background 0.22s ease, box-shadow 0.22s ease;
     }
 
     .main-nav.scrolled {
@@ -186,39 +175,42 @@
       -webkit-backdrop-filter: blur(20px);
       border-bottom: 1px solid var(--border);
       box-shadow: var(--shadow-sm);
-      padding: 10px 0;
+      padding: 9px 0;
     }
 
     .nav-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      gap: 12px;
     }
 
     .brand-link {
       display: inline-flex;
       align-items: center;
-      gap: 9px;
+      gap: 8px;
       font-weight: 800;
-      font-size: 1.08rem;
+      font-size: 1.05rem;
       letter-spacing: -0.03em;
       color: var(--text);
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .suite-chip {
       display: inline-grid;
       place-items: center;
-      height: 27px;
-      padding: 0 8px;
+      height: 26px;
+      padding: 0 7px;
       border-radius: 7px;
       font-family: var(--font-sans);
       font-weight: 800;
-      font-size: 0.73rem;
+      font-size: 0.72rem;
       letter-spacing: -0.01em;
+      white-space: nowrap;
     }
     .chip-pr { background: #00005b; color: #a5b4fc; border: 1px solid #3730a3; }
-    .chip-ai { background: linear-gradient(135deg, #4f46e5, #0891b2); color: #ffffff; box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3); }
+    .chip-ai { background: linear-gradient(135deg, #4f46e5, #0891b2); color: #ffffff; }
     .chip-code { background: #052e16; color: #6ee7b7; border: 1px solid #059669; }
 
     .pill-dock {
@@ -237,32 +229,33 @@
 
     .pill-dock a {
       display: inline-block;
-      padding: 7px 14px;
+      padding: 7px 13px;
       border-radius: 999px;
       font-family: var(--font-mono);
-      font-size: 0.72rem;
+      font-size: 0.71rem;
       font-weight: 700;
       letter-spacing: 0.04em;
       text-transform: uppercase;
       color: var(--text-sub);
+      white-space: nowrap;
       transition: all 0.18s ease;
     }
     .pill-dock a:hover { color: var(--text); }
     .pill-dock a.active {
       background: var(--cta-bg);
       color: var(--cta-fg);
-      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.16);
     }
 
     .nav-ctas {
       display: flex;
       align-items: center;
       gap: 8px;
+      flex-shrink: 0;
     }
 
     .theme-btn {
-      width: 38px;
-      height: 38px;
+      width: 36px;
+      height: 36px;
       border-radius: 999px;
       border: 1px solid var(--border);
       background: var(--glass-strong);
@@ -270,6 +263,7 @@
       display: inline-grid;
       place-items: center;
       cursor: pointer;
+      flex-shrink: 0;
       transition: transform 0.18s ease, border-color 0.18s ease;
     }
     .theme-btn:hover { transform: scale(1.06); border-color: var(--indigo); }
@@ -278,66 +272,62 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 8px 14px;
+      padding: 8px 13px;
       border-radius: 999px;
       border: 1px solid var(--indigo-border);
       background: var(--indigo-soft);
       color: var(--indigo);
       font-family: var(--font-mono);
-      font-size: 0.72rem;
+      font-size: 0.71rem;
       font-weight: 700;
       letter-spacing: 0.03em;
       text-transform: uppercase;
+      white-space: nowrap;
       cursor: pointer;
       transition: all 0.18s ease;
     }
-    .resume-pill-btn:hover {
-      background: var(--indigo);
-      color: #ffffff;
-    }
+    .resume-pill-btn:hover { background: var(--indigo); color: #ffffff; }
 
     .talk-pill-btn {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      padding: 9px 18px;
+      gap: 6px;
+      padding: 8px 16px;
       border-radius: 999px;
       background: var(--cta-bg);
       color: var(--cta-fg);
       font-family: var(--font-mono);
-      font-size: 0.73rem;
+      font-size: 0.72rem;
       font-weight: 700;
       letter-spacing: 0.04em;
       text-transform: uppercase;
+      white-space: nowrap;
       transition: all 0.2s ease;
     }
-    .talk-pill-btn:hover {
-      background: #4f46e5;
-      color: #ffffff;
-      transform: translateY(-1px);
-    }
+    .talk-pill-btn:hover { background: #4f46e5; color: #ffffff; transform: translateY(-1px); }
 
     .burger-btn {
       display: none;
-      width: 40px;
-      height: 40px;
-      border-radius: 12px;
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
       border: 1px solid var(--border);
       background: var(--card);
       color: var(--text);
       align-items: center;
       justify-content: center;
+      flex-shrink: 0;
       cursor: pointer;
     }
 
     /* ==========================================================================
-       2. HERO — BRIGHT LUMINOUS GRID + UPGRADED NLE COLOR MONITOR CENTERPIECE
+       2. HERO — CLEAR VISIBLE PORTFOLIO HEADER + PROPORTIONED ABOVE-FOLD STAGE
        ========================================================================== */
     .hero {
       position: relative;
-      margin-top: -70px;
-      padding: 98px 0 80px;
-      background: linear-gradient(180deg, var(--hero-g1) 0%, var(--hero-g2) 52%, var(--hero-g3) 100%);
+      margin-top: -64px;
+      padding: 82px 0 58px;
+      background: linear-gradient(180deg, var(--hero-g1) 0%, var(--hero-g2) 54%, var(--hero-g3) 100%);
       overflow: hidden;
     }
 
@@ -348,7 +338,7 @@
       background-image:
         linear-gradient(var(--grid-line) 1px, transparent 1px),
         linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-      background-size: 46px 46px;
+      background-size: 44px 44px;
       pointer-events: none;
     }
 
@@ -357,37 +347,36 @@
       border-radius: 50%;
       filter: blur(115px);
       pointer-events: none;
-      opacity: 0.65;
+      opacity: 0.6;
     }
-    html[data-theme="dark"] .aurora-orb { opacity: 0.18; }
-    .ao-1 { width: 450px; height: 450px; background: #bae6fd; top: -90px; left: -90px; }
-    .ao-2 { width: 460px; height: 460px; background: #c7d2fe; top: 30px; right: -100px; }
-    .ao-3 { width: 360px; height: 360px; background: #a7f3d0; bottom: 80px; left: 16%; opacity: 0.45; }
+    html[data-theme="dark"] .aurora-orb { opacity: 0.16; }
+    .ao-1 { width: 420px; height: 420px; background: #bae6fd; top: -90px; left: -90px; }
+    .ao-2 { width: 430px; height: 430px; background: #c7d2fe; top: 20px; right: -100px; }
+    .ao-3 { width: 320px; height: 320px; background: #a7f3d0; bottom: 50px; left: 18%; opacity: 0.4; }
 
     .hero-wrap { position: relative; z-index: 2; }
 
-    /* Top Status Bar Pills */
     .status-row {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 20px;
+      gap: 10px;
+      margin-bottom: 10px;
     }
 
     .status-glass {
       display: inline-flex;
       align-items: center;
-      gap: 9px;
-      padding: 7px 16px;
+      gap: 8px;
+      padding: 6px 14px;
       border-radius: 999px;
       background: var(--glass-strong);
       backdrop-filter: blur(12px);
       border: 1px solid var(--border);
       box-shadow: var(--shadow-sm);
       font-family: var(--font-mono);
-      font-size: 0.71rem;
+      font-size: 0.69rem;
       font-weight: 700;
       letter-spacing: 0.05em;
       text-transform: uppercase;
@@ -408,33 +397,43 @@
       50% { opacity: 0.35; transform: scale(0.8); }
     }
 
-    /* Monitor Stage + Giant Watermark + Outer Floating Studio Widgets */
+    /* Monitor Stage — PORTFOLIO stands 84% CLEAR & CRISP above monitor! */
     .monitor-stage {
       position: relative;
       max-width: 1180px;
-      margin: 14px auto 42px;
-      padding-top: 44px;
+      margin: 4px auto 24px;
+      padding-top: 92px;
     }
 
     .hero-watermark {
       position: absolute;
-      top: -12px;
+      top: -4px;
       left: 50%;
-      transform: translateX(-50%) scaleY(1.07);
+      transform: translateX(-50%);
       font-family: var(--font-display);
-      font-size: clamp(5.2rem, 17.5vw, 14rem);
-      line-height: 0.85;
-      letter-spacing: 0.025em;
-      color: var(--watermark-fill);
-      -webkit-text-stroke: 1.5px var(--watermark-stroke);
-      text-shadow: var(--watermark-shadow);
+      font-size: clamp(3.6rem, 11vw, 8.8rem);
+      line-height: 0.88;
+      letter-spacing: 0.07em;
+      background: linear-gradient(180deg, rgba(79, 70, 229, 0.34) 0%, rgba(37, 99, 235, 0.16) 76%, rgba(79, 70, 229, 0.04) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      -webkit-text-stroke: 1.5px rgba(79, 70, 229, 0.32);
       white-space: nowrap;
       user-select: none;
       pointer-events: none;
-      z-index: 0;
+      z-index: 1;
     }
 
-    /* 4 Outer Floating Tactile Widgets (Zero Overlap with 740px Monitor!) */
+    html[data-theme="dark"] .hero-watermark {
+      background: linear-gradient(180deg, rgba(165, 180, 252, 0.32) 0%, rgba(56, 189, 248, 0.14) 78%, transparent 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      -webkit-text-stroke: 1.5px rgba(165, 180, 252, 0.3);
+    }
+
+    /* 4 Outer Floating Studio Widgets (Cleanly in 265px Side Margins!) */
     .float-card {
       position: absolute;
       z-index: 5;
@@ -443,118 +442,123 @@
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
       border: 1px solid var(--border-strong);
-      border-radius: 18px;
+      border-radius: 16px;
       box-shadow: var(--shadow-card);
-      padding: 11px 14px;
-      transition: transform 0.25s ease;
+      padding: 10px 13px;
+      transition: transform 0.22s ease;
     }
     .float-card:hover { transform: translateY(-3px); }
 
     .fc-top-left {
-      top: 52px;
-      left: 0;
+      top: 96px;
+      left: 10px;
       display: flex;
       align-items: center;
-      gap: 11px;
+      gap: 10px;
     }
 
     .spin-reel {
-      width: 50px;
-      height: 50px;
+      width: 44px;
+      height: 44px;
       border-radius: 50%;
       background:
         radial-gradient(circle at center, #0f172a 0 15%, #ff3b00 16% 32%, #fbbf24 33% 38%, #1e293b 39% 57%, #334155 58% 60%, #090d16 61% 100%);
-      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.26);
       animation: spin360 9s linear infinite;
       flex-shrink: 0;
     }
     @keyframes spin360 { to { transform: rotate(360deg); } }
 
     .fc-top-right {
-      top: 64px;
-      right: 0;
+      top: 104px;
+      right: 10px;
       font-family: var(--font-mono);
-      font-size: 0.7rem;
+      font-size: 0.69rem;
       font-weight: 700;
     }
 
     .fc-bot-left {
-      bottom: 44px;
-      left: 0;
+      bottom: 28px;
+      left: 10px;
       font-family: var(--font-mono);
-      font-size: 0.68rem;
+      font-size: 0.67rem;
     }
 
     .fc-bot-right {
-      bottom: 44px;
-      right: 0;
+      bottom: 28px;
+      right: 10px;
       display: flex;
       align-items: center;
-      gap: 9px;
+      gap: 8px;
       font-family: var(--font-mono);
-      font-size: 0.7rem;
+      font-size: 0.69rem;
       font-weight: 700;
     }
 
-    /* Centerpiece Hardware NLE Studio Monitor (Upgraded UI) */
+    /* Compact, Sleek Hardware NLE Studio Monitor (640px wide so Hero H1 fits Above Fold!) */
     .studio-monitor {
       position: relative;
       z-index: 2;
-      max-width: 740px;
+      max-width: 640px;
       margin: 0 auto;
       background: linear-gradient(180deg, #191d2b 0%, #0e111a 100%);
       border: 3px solid #2e344a;
       border-radius: var(--r-xl);
-      padding: 18px 20px 16px;
+      padding: 14px 16px 12px;
       color: #f1f5f9;
       box-shadow: var(--shadow-monitor);
     }
 
     .mon-top {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
-      padding: 0 4px 12px;
+      gap: 8px;
+      padding: 0 2px 10px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
       font-family: var(--font-mono);
-      font-size: 0.71rem;
+      font-size: 0.68rem;
     }
 
     .mon-brand {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
       font-weight: 700;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.05em;
       color: #f8fafc;
+      white-space: nowrap;
     }
 
     .mon-controls {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
+      flex-wrap: nowrap;
     }
 
     .mon-tc {
       color: #34d399;
       font-weight: 700;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.05em;
       background: rgba(16, 185, 129, 0.12);
       border: 1px solid rgba(52, 211, 153, 0.28);
-      padding: 3px 9px;
+      padding: 2px 8px;
       border-radius: 6px;
+      white-space: nowrap;
     }
 
     .mon-btn {
       background: rgba(255, 255, 255, 0.08);
       border: 1px solid rgba(255, 255, 255, 0.14);
       color: #e2e8f0;
-      padding: 3px 9px;
+      padding: 2px 8px;
       border-radius: 6px;
       font-family: var(--font-mono);
-      font-size: 0.66rem;
+      font-size: 0.64rem;
       font-weight: 600;
+      white-space: nowrap;
       cursor: pointer;
       transition: background 0.16s ease;
     }
@@ -564,29 +568,30 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
-      padding: 10px 4px;
+      gap: 8px;
+      padding: 8px 2px;
       font-family: var(--font-mono);
-      font-size: 0.71rem;
+      font-size: 0.68rem;
       color: #94a3b8;
     }
 
     .mon-seq-file {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
       color: #f8fafc;
       font-weight: 600;
+      min-width: 0;
       overflow: hidden;
       text-overflow: ellipsis;
       white-space: nowrap;
     }
 
-    /* Upgraded Monitor Screen with Viewfinder Guides & Real HD Preview */
+    /* True 16:9 HD Preview Screen (Zero Pillarboxing!) */
     .mon-screen {
       position: relative;
-      aspect-ratio: 16 / 8.6;
-      border-radius: 18px;
+      aspect-ratio: 16 / 8.3;
+      border-radius: 15px;
       overflow: hidden;
       background: #06070c;
       border: 1px solid rgba(255, 255, 255, 0.12);
@@ -597,16 +602,16 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      opacity: 0.88;
+      opacity: 0.9;
       transition: transform 0.5s ease, opacity 0.3s ease;
     }
-    .mon-screen:hover img { transform: scale(1.035); opacity: 0.98; }
+    .mon-screen:hover img { transform: scale(1.03); opacity: 0.98; }
 
     .mon-hud {
       position: absolute;
       inset: 0;
-      background: linear-gradient(to top, rgba(6, 7, 12, 0.93) 5%, rgba(6, 7, 12, 0.2) 55%, rgba(6, 7, 12, 0.45) 100%);
-      padding: 15px 18px;
+      background: linear-gradient(to top, rgba(6, 7, 12, 0.92) 4%, rgba(6, 7, 12, 0.12) 50%, rgba(6, 7, 12, 0.38) 100%);
+      padding: 12px 15px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -621,25 +626,26 @@
 
     .hud-tag-left {
       font-family: var(--font-mono);
-      font-size: 0.67rem;
+      font-size: 0.64rem;
       font-weight: 700;
-      padding: 4px 10px;
+      padding: 3px 9px;
       border-radius: 999px;
-      background: rgba(15, 23, 42, 0.82);
+      background: rgba(15, 23, 42, 0.85);
       border: 1px solid rgba(129, 140, 248, 0.45);
       color: #c7d2fe;
-      backdrop-filter: blur(8px);
+      white-space: nowrap;
     }
 
     .hud-tag-right {
       font-family: var(--font-mono);
-      font-size: 0.67rem;
+      font-size: 0.64rem;
       font-weight: 700;
-      padding: 4px 10px;
+      padding: 3px 9px;
       border-radius: 999px;
-      background: rgba(6, 78, 59, 0.85);
+      background: rgba(6, 78, 59, 0.88);
       border: 1px solid rgba(52, 211, 153, 0.5);
       color: #6ee7b7;
+      white-space: nowrap;
     }
 
     .mon-play-trigger {
@@ -647,14 +653,14 @@
       top: 50%;
       left: 50%;
       transform: translate(-50%, -50%);
-      width: 64px;
-      height: 64px;
+      width: 56px;
+      height: 56px;
       border-radius: 50%;
       background: rgba(255, 255, 255, 0.95);
       color: #090a10;
       display: grid;
       place-items: center;
-      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.6);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
       transition: transform 0.22s ease, background 0.22s ease, color 0.22s ease;
     }
     .mon-screen:hover .mon-play-trigger {
@@ -667,109 +673,108 @@
       display: flex;
       align-items: flex-end;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
     }
 
     .mon-kicker {
       font-family: var(--font-mono);
-      font-size: 0.67rem;
+      font-size: 0.63rem;
       color: #a5b4fc;
       letter-spacing: 0.05em;
       text-transform: uppercase;
-      margin-bottom: 3px;
+      margin-bottom: 2px;
     }
 
     .mon-clip-title {
-      font-size: clamp(0.98rem, 1.9vw, 1.22rem);
+      font-size: clamp(0.92rem, 1.6vw, 1.1rem);
       font-weight: 800;
       color: #ffffff;
-      line-height: 1.25;
+      line-height: 1.24;
     }
 
-    /* Multi-Track NLE Timeline */
+    /* Synchronized 5-Zone Timeline */
     .mon-timeline {
       position: relative;
-      margin-top: 14px;
+      margin-top: 10px;
       background: #090b12;
       border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 14px;
-      padding: 10px 12px;
+      border-radius: 12px;
+      padding: 8px 10px;
       overflow: hidden;
     }
 
     .tl-row {
       display: grid;
-      grid-template-columns: 28px 1fr;
+      grid-template-columns: 24px 1fr;
       align-items: center;
-      gap: 8px;
-      margin-bottom: 6px;
+      gap: 7px;
+      margin-bottom: 5px;
     }
     .tl-row:last-child { margin-bottom: 0; }
 
     .tl-label {
       font-family: var(--font-mono);
-      font-size: 0.63rem;
+      font-size: 0.6rem;
       font-weight: 700;
       color: #64748b;
     }
 
     .tl-lane {
-      display: flex;
-      gap: 6px;
-      height: 24px;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 4px;
+      height: 21px;
       background: rgba(255, 255, 255, 0.03);
-      border-radius: 6px;
+      border-radius: 5px;
       padding: 2px;
-      overflow: hidden;
     }
 
     .tl-clip {
       height: 100%;
-      border-radius: 4px;
-      padding: 0 8px;
+      border-radius: 3px;
+      padding: 0 6px;
       display: inline-flex;
       align-items: center;
       font-family: var(--font-mono);
-      font-size: 0.62rem;
+      font-size: 0.59rem;
       font-weight: 600;
       color: #ffffff;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
       cursor: pointer;
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      transition: filter 0.16s ease;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      transition: filter 0.15s ease;
     }
     .tl-clip:hover { filter: brightness(1.2); }
     .tl-clip.active { outline: 2px solid #ffffff; outline-offset: -1px; }
 
-    .tc-indigo { background: linear-gradient(90deg, #4f46e5, #7c3aed); width: 42%; }
-    .tc-purple { background: linear-gradient(90deg, #9333ea, #c026d3); width: 46%; }
-    .tc-cyan   { background: linear-gradient(90deg, #0284c7, #0d9488); width: 37%; }
-    .tc-amber  { background: linear-gradient(90deg, #d97706, #ea580c); width: 33%; }
-    .tc-rose   { background: linear-gradient(90deg, #e11d48, #db2777); width: 28%; }
-    .tc-blue   { background: linear-gradient(90deg, #2563eb, #3b82f6); width: 52%; }
-    .tc-teal   { background: linear-gradient(90deg, #0f766e, #059669); width: 46%; }
+    .tc-0 { background: linear-gradient(90deg, #4f46e5, #7c3aed); }
+    .tc-1 { background: linear-gradient(90deg, #9333ea, #c026d3); }
+    .tc-2 { background: linear-gradient(90deg, #0284c7, #0d9488); }
+    .tc-3 { background: linear-gradient(90deg, #d97706, #ea580c); }
+    .tc-4 { background: linear-gradient(90deg, #e11d48, #db2777); }
+    .tc-base-a { background: rgba(37, 99, 235, 0.75); grid-column: span 3; }
+    .tc-base-b { background: rgba(5, 150, 105, 0.75); grid-column: span 2; }
 
     .tl-audio {
       display: flex;
       align-items: center;
       gap: 3px;
-      height: 22px;
+      height: 18px;
       background: rgba(6, 78, 59, 0.25);
       border: 1px solid rgba(16, 185, 129, 0.3);
-      border-radius: 6px;
-      padding: 0 8px;
+      border-radius: 5px;
+      padding: 0 6px;
       overflow: hidden;
     }
-
     .w-bar { flex: 1; background: #10b981; border-radius: 2px; opacity: 0.85; }
 
     .tl-playhead {
       position: absolute;
-      top: 6px;
-      bottom: 6px;
-      left: 16%;
+      top: 5px;
+      bottom: 5px;
+      left: 14%;
       width: 2px;
       background: var(--rec);
       box-shadow: 0 0 10px var(--rec);
@@ -782,7 +787,7 @@
       top: -2px;
       left: -5px;
       width: 12px;
-      height: 10px;
+      height: 9px;
       background: var(--rec);
       clip-path: polygon(0 0, 100% 0, 50% 100%);
     }
@@ -791,8 +796,9 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 11px 6px 0;
-      font-size: 0.74rem;
+      gap: 8px;
+      padding: 9px 4px 0;
+      font-size: 0.71rem;
       color: #94a3b8;
     }
 
@@ -801,10 +807,10 @@
       font-style: italic;
       font-weight: 700;
       color: #f1f5f9;
-      font-size: 0.94rem;
+      font-size: 0.88rem;
     }
 
-    /* Lower Hero Editorial Headline & CTAs */
+    /* Lower Hero Headline & CTAs (Now Visible Above the Fold on 1440×900!) */
     .hero-editorial {
       text-align: center;
       max-width: 840px;
@@ -815,7 +821,7 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 8px 20px;
+      padding: 6px 18px;
       border-radius: 999px;
       background: var(--card);
       border: 1px solid var(--indigo-border);
@@ -823,26 +829,26 @@
       font-family: var(--font-serif);
       font-style: italic;
       font-weight: 700;
-      font-size: 1.02rem;
+      font-size: 0.98rem;
       color: var(--indigo);
-      margin-bottom: 14px;
+      margin-bottom: 10px;
     }
 
     .hero-h1 {
       font-family: var(--font-display);
-      font-size: clamp(4rem, 9.8vw, 7.5rem);
+      font-size: clamp(3.6rem, 8.6vw, 6.4rem);
       line-height: 0.92;
       letter-spacing: 0.025em;
       color: var(--text);
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .hero-bio {
-      font-size: clamp(1rem, 1.85vw, 1.15rem);
+      font-size: clamp(0.96rem, 1.7vw, 1.1rem);
       color: var(--text-sub);
-      max-width: 710px;
-      margin: 0 auto 28px;
-      line-height: 1.72;
+      max-width: 700px;
+      margin: 0 auto 22px;
+      line-height: 1.68;
     }
 
     .hl-line {
@@ -859,20 +865,20 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: center;
-      gap: 12px;
-      margin-bottom: 18px;
+      gap: 10px;
+      margin-bottom: 16px;
     }
 
     .btn-hero-solid {
       display: inline-flex;
       align-items: center;
-      gap: 9px;
-      padding: 15px 28px;
+      gap: 8px;
+      padding: 13px 26px;
       border-radius: 999px;
       background: var(--cta-bg);
       color: var(--cta-fg);
       font-family: var(--font-mono);
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 700;
       letter-spacing: 0.05em;
       text-transform: uppercase;
@@ -881,23 +887,19 @@
       box-shadow: var(--shadow-card);
       transition: all 0.2s ease;
     }
-    .btn-hero-solid:hover {
-      background: #4f46e5;
-      color: #ffffff;
-      transform: translateY(-2px);
-    }
+    .btn-hero-solid:hover { background: #4f46e5; color: #ffffff; transform: translateY(-2px); }
 
     .btn-hero-glass {
       display: inline-flex;
       align-items: center;
-      gap: 9px;
-      padding: 15px 24px;
+      gap: 8px;
+      padding: 13px 22px;
       border-radius: 999px;
       background: var(--card);
       color: var(--text);
       border: 1px solid var(--border-strong);
       font-family: var(--font-mono);
-      font-size: 0.79rem;
+      font-size: 0.77rem;
       font-weight: 700;
       letter-spacing: 0.04em;
       text-transform: uppercase;
@@ -905,26 +907,41 @@
       box-shadow: var(--shadow-sm);
       transition: all 0.2s ease;
     }
-    .btn-hero-glass:hover {
-      border-color: var(--indigo);
-      color: var(--indigo);
-      transform: translateY(-2px);
+    .btn-hero-glass:hover { border-color: var(--indigo); color: var(--indigo); transform: translateY(-2px); }
+
+    /* Mobile / Tablet Quick Metrics Bar (Shown when outer floating cards hide!) */
+    .mobile-hero-stats {
+      display: none;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .mhs-pill {
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--text);
     }
 
     .hero-cue {
       font-family: var(--font-mono);
-      font-size: 0.7rem;
+      font-size: 0.69rem;
       letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--text-muted);
     }
 
     /* ==========================================================================
-       SHARED SECTION LAYOUT & TYPOGRAPHY
+       SHARED SECTION LAYOUT & UNIFIED DISPLAY TYPOGRAPHY
        ========================================================================== */
     section.sec {
-      padding: 82px 0;
-      scroll-margin-top: 78px;
+      padding: 76px 0;
+      scroll-margin-top: 76px;
       border-top: 1px solid var(--border);
     }
     .bg-a { background: var(--sec-a); }
@@ -937,7 +954,7 @@
       align-items: flex-end;
       justify-content: space-between;
       gap: 20px;
-      margin-bottom: 36px;
+      margin-bottom: 34px;
     }
 
     .idx-pill {
@@ -959,32 +976,19 @@
 
     .h2-display {
       font-family: var(--font-display);
-      font-size: clamp(2.5rem, 5.2vw, 4rem);
+      font-size: clamp(2.45rem, 5vw, 3.85rem);
       line-height: 0.95;
       letter-spacing: 0.025em;
     }
 
-    .h2-serif {
-      font-family: var(--font-serif);
-      font-style: italic;
-      font-weight: 700;
-      font-size: clamp(2.1rem, 4.5vw, 3.35rem);
-      line-height: 1.08;
-      letter-spacing: -0.02em;
-    }
-
     .sec-lead {
       color: var(--text-sub);
-      font-size: 0.98rem;
-      max-width: 620px;
+      font-size: 0.97rem;
+      max-width: 630px;
       margin-top: 8px;
     }
 
-    .filter-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+    .filter-pills { display: flex; flex-wrap: wrap; gap: 8px; }
 
     .f-pill {
       padding: 8px 16px;
@@ -1006,16 +1010,16 @@
       background: var(--indigo);
       color: #ffffff;
       border-color: var(--indigo);
-      box-shadow: 0 8px 20px rgba(79, 70, 229, 0.28);
+      box-shadow: 0 8px 20px rgba(79, 70, 229, 0.26);
     }
 
     /* ==========================================================================
-       01 // SELECTED YOUTUBE WORK (16:9 HD MASTER CUTS) + 02 // 9:16 VIRAL STAGE
+       01 // SELECTED YOUTUBE WORK (3×4 BALANCED GRID, UNOBSTRUCTED THUMBNAILS)
        ========================================================================== */
     .yt-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 22px;
+      gap: 20px;
     }
 
     .yt-card {
@@ -1026,10 +1030,11 @@
       box-shadow: var(--shadow-card);
       display: flex;
       flex-direction: column;
+      height: 100%;
       transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
     }
     .yt-card:hover {
-      transform: translateY(-6px);
+      transform: translateY(-5px);
       border-color: var(--indigo-border);
       box-shadow: var(--shadow-hover);
     }
@@ -1049,25 +1054,27 @@
       object-fit: cover;
       transition: transform 0.42s ease;
     }
-    .yt-card:hover .yt-media img { transform: scale(1.05); }
+    .yt-card:hover .yt-media img { transform: scale(1.045); }
 
     .yt-scrim {
       position: absolute;
       inset: 0;
-      background: linear-gradient(to top, rgba(9, 10, 16, 0.62), rgba(9, 10, 16, 0.05));
+      background: radial-gradient(circle at center, rgba(9, 10, 16, 0.18), rgba(9, 10, 16, 0.32));
       display: grid;
       place-items: center;
+      opacity: 0.92;
+      transition: opacity 0.2s ease;
     }
 
     .play-orb {
-      width: 50px;
-      height: 50px;
+      width: 48px;
+      height: 48px;
       border-radius: 50%;
       background: rgba(255, 255, 255, 0.94);
       color: #0f172a;
       display: grid;
       place-items: center;
-      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.38);
       transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
     }
     .yt-card:hover .play-orb {
@@ -1076,40 +1083,47 @@
       color: #ffffff;
     }
 
-    .yt-ch-tag {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.94);
-      color: #0f172a;
-      font-family: var(--font-mono);
-      font-size: 0.66rem;
-      font-weight: 700;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
-    }
-
     .yt-content {
-      padding: 15px 9px 7px;
+      padding: 14px 8px 6px;
       display: flex;
       flex-direction: column;
       flex-grow: 1;
     }
 
-    .yt-title {
-      font-size: 0.99rem;
-      font-weight: 700;
-      line-height: 1.42;
-      margin-bottom: 10px;
-      flex-grow: 1;
+    .yt-eyebrow {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 7px;
     }
 
-    .yt-spec {
+    .yt-ch-pill {
       font-family: var(--font-mono);
-      font-size: 0.69rem;
+      font-size: 0.66rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: var(--indigo-soft);
+      color: var(--indigo);
+    }
+
+    .yt-format {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
       color: var(--text-muted);
+    }
+
+    .yt-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      line-height: 1.42;
+      min-height: 2.84em;
       margin-bottom: 12px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
     }
 
     .yt-actions {
@@ -1117,6 +1131,7 @@
       align-items: center;
       justify-content: space-between;
       padding-top: 11px;
+      margin-top: auto;
       border-top: 1px solid var(--border);
     }
 
@@ -1139,7 +1154,25 @@
     }
     .ext-mono:hover { color: var(--text); }
 
-    /* 4-Column 9:16 Vertical Video Stage (Yash's Signature Vertical Grid) */
+    /* 12th Archive CTA Card so 3×4 Grid is 100% Symmetrical */
+    .yt-archive-card {
+      background: linear-gradient(145deg, #111629 0%, #1e1b4b 58%, #0f172a 100%);
+      color: #ffffff;
+      border: 1px solid rgba(129, 140, 248, 0.35);
+      border-radius: var(--r-md);
+      padding: 26px 24px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+      transition: transform 0.24s ease, box-shadow 0.24s ease;
+    }
+    .yt-archive-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); }
+
+    /* ==========================================================================
+       02 // 9:16 VERTICAL STAGE — REAL FULL-HD COVERS + CLEAN FOOTER BELOW IMAGE
+       ========================================================================== */
     .v916-grid {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1147,122 +1180,133 @@
     }
 
     .v916-card {
-      position: relative;
-      aspect-ratio: 9 / 15.4;
-      border-radius: 24px;
-      overflow: hidden;
-      background: #090b12;
-      border: 2px solid var(--border);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 10px;
       box-shadow: var(--shadow-card);
-      cursor: pointer;
+      display: flex;
+      flex-direction: column;
       transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
     }
     .v916-card:hover {
-      transform: translateY(-6px);
+      transform: translateY(-5px);
       border-color: var(--indigo);
       box-shadow: var(--shadow-hover);
     }
 
-    .v916-card img {
+    .v916-cover {
+      position: relative;
+      aspect-ratio: 9 / 14.5;
+      border-radius: 15px;
+      overflow: hidden;
+      background: linear-gradient(155deg, #1e1b4b, #4f46e5);
+      cursor: pointer;
+    }
+
+    .v916-cover img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       transition: transform 0.45s ease;
     }
-    .v916-card:hover img { transform: scale(1.06); }
+    .v916-card:hover .v916-cover img { transform: scale(1.05); }
 
-    .ig-art-0 { position: absolute; inset: 0; background: radial-gradient(circle at 85% 15%, #fb7185, transparent 55%), linear-gradient(160deg, #1e1b4b 0%, #4f46e5 55%, #be123c 100%); }
-    .ig-art-1 { position: absolute; inset: 0; background: radial-gradient(circle at 82% 15%, #34d399, transparent 55%), linear-gradient(160deg, #0f172a 0%, #0369a1 55%, #059669 100%); }
-    .ig-art-2 { position: absolute; inset: 0; background: radial-gradient(circle at 85% 18%, #fbbf24, transparent 55%), linear-gradient(160deg, #1e1b4b 0%, #6d28d9 55%, #ea580c 100%); }
-    .ig-art-3 { position: absolute; inset: 0; background: radial-gradient(circle at 80% 15%, #38bdf8, transparent 55%), linear-gradient(160deg, #172554 0%, #4338ca 55%, #0d9488 100%); }
-
-    .v916-hud {
+    .v916-badges {
       position: absolute;
-      inset: 0;
-      background: linear-gradient(to top, rgba(6, 7, 12, 0.94) 8%, rgba(6, 7, 12, 0.18) 52%, rgba(6, 7, 12, 0.42) 100%);
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      z-index: 2;
-    }
-
-    .v916-top {
+      top: 10px;
+      left: 10px;
+      right: 10px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 6px;
+      z-index: 2;
     }
 
     .badge-yt-short {
       font-family: var(--font-mono);
-      font-size: 0.65rem;
+      font-size: 0.63rem;
       font-weight: 700;
-      padding: 4px 9px;
+      padding: 3px 8px;
       border-radius: 999px;
       background: #ef4444;
       color: #ffffff;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
     }
 
     .badge-ig-reel {
       font-family: var(--font-mono);
-      font-size: 0.65rem;
+      font-size: 0.63rem;
       font-weight: 700;
-      padding: 4px 9px;
+      padding: 3px 8px;
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.94);
       color: #be123c;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
     }
 
     .badge-views {
       font-family: var(--font-mono);
-      font-size: 0.67rem;
+      font-size: 0.64rem;
       font-weight: 700;
-      padding: 4px 10px;
+      padding: 3px 9px;
       border-radius: 999px;
-      background: rgba(15, 23, 42, 0.78);
-      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(15, 23, 42, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.2);
       color: #ffffff;
       backdrop-filter: blur(6px);
     }
 
     .v916-play {
       position: absolute;
-      top: 44%;
+      top: 50%;
       left: 50%;
       transform: translate(-50%, -50%);
-      width: 50px;
-      height: 50px;
+      width: 48px;
+      height: 48px;
       border-radius: 50%;
-      background: rgba(255, 255, 255, 0.93);
+      background: rgba(255, 255, 255, 0.92);
       color: #0f172a;
       display: grid;
       place-items: center;
       box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
-      z-index: 3;
+      z-index: 2;
       transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
     }
     .v916-card:hover .v916-play {
-      transform: translate(-50%, -50%) scale(1.12);
+      transform: translate(-50%, -50%) scale(1.1);
       background: var(--indigo);
       color: #ffffff;
     }
 
+    .v916-info {
+      padding: 12px 6px 4px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
     .v916-handle {
       font-family: var(--font-mono);
-      font-size: 0.67rem;
-      color: #a5b4fc;
+      font-size: 0.66rem;
+      font-weight: 600;
+      color: var(--indigo);
       margin-bottom: 4px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .v916-title {
-      font-size: 0.92rem;
+      font-size: 0.89rem;
       font-weight: 700;
-      color: #ffffff;
-      line-height: 1.35;
+      color: var(--text);
+      line-height: 1.38;
+      min-height: 2.76em;
       margin-bottom: 10px;
       display: -webkit-box;
-      -webkit-line-clamp: 3;
+      -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
       overflow: hidden;
     }
@@ -1272,12 +1316,11 @@
       align-items: center;
       justify-content: space-between;
       padding-top: 9px;
-      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      margin-top: auto;
+      border-top: 1px solid var(--border);
       font-family: var(--font-mono);
-      font-size: 0.68rem;
-      color: #cbd5e1;
+      font-size: 0.7rem;
     }
-    .v916-foot a { color: #ffffff; font-weight: 700; text-decoration: underline; }
 
     .tech-spec-bar {
       margin-top: 26px;
@@ -1329,12 +1372,7 @@
       letter-spacing: 0.06em;
       margin-bottom: 4px;
     }
-
-    .ast-val {
-      font-weight: 800;
-      font-size: 0.94rem;
-      line-height: 1.3;
-    }
+    .ast-val { font-weight: 800; font-size: 0.94rem; line-height: 1.3; }
 
     .ai-lab-grid {
       display: grid;
@@ -1382,11 +1420,12 @@
       width: 46px;
       height: 46px;
       border-radius: 13px;
-      background: var(--indigo-soft);
-      color: var(--indigo);
+      background: linear-gradient(135deg, #4f46e5, #2563eb);
+      color: #ffffff;
       display: grid;
       place-items: center;
-      font-size: 1.35rem;
+      font-size: 1.3rem;
+      box-shadow: 0 6px 16px rgba(79, 70, 229, 0.25);
     }
 
     .alc-pill {
@@ -1400,19 +1439,8 @@
       color: var(--emerald);
     }
 
-    .alc-title {
-      font-size: 1.24rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      margin-bottom: 8px;
-    }
-
-    .alc-desc {
-      font-size: 0.92rem;
-      color: var(--text-sub);
-      line-height: 1.66;
-      margin-bottom: 16px;
-    }
+    .alc-title { font-size: 1.24rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+    .alc-desc { font-size: 0.92rem; color: var(--text-sub); line-height: 1.66; margin-bottom: 16px; }
 
     .chip-row { display: flex; flex-wrap: wrap; gap: 7px; }
     .t-tag {
@@ -1441,7 +1469,7 @@
     }
 
     /* ==========================================================================
-       04 // MEDIA CHANNELS & AUDIENCE IMPACT (YASH CREATOR NETWORK FORMAT)
+       04 // CHANNELS & AUDIENCE IMPACT
        ========================================================================== */
     .impact-bento {
       display: grid;
@@ -1516,13 +1544,13 @@
     }
 
     .net-avatar {
-      width: 52px;
-      height: 52px;
-      border-radius: 15px;
+      width: 50px;
+      height: 50px;
+      border-radius: 14px;
       display: grid;
       place-items: center;
       font-family: var(--font-display);
-      font-size: 1.45rem;
+      font-size: 1.4rem;
       letter-spacing: 0.04em;
       color: #ffffff;
       background: linear-gradient(135deg, #4f46e5, #0891b2);
@@ -1542,18 +1570,8 @@
       margin-bottom: 5px;
     }
 
-    .net-name {
-      font-size: 1.18rem;
-      font-weight: 800;
-      margin-bottom: 6px;
-    }
-
-    .net-desc {
-      font-size: 0.87rem;
-      color: var(--text-sub);
-      line-height: 1.58;
-      margin-bottom: 18px;
-    }
+    .net-name { font-size: 1.16rem; font-weight: 800; margin-bottom: 6px; }
+    .net-desc { font-size: 0.87rem; color: var(--text-sub); line-height: 1.58; margin-bottom: 18px; }
 
     .net-foot {
       display: flex;
@@ -1578,13 +1596,13 @@
     .net-btn:hover { text-decoration: underline; }
 
     /* ==========================================================================
-       05 // ABOUT ME & VERIFIED TRACK RECORD (7 + 5 SPLIT)
+       05 // ABOUT ME & FULL ON-PAGE RESUME (EQUAL-HEIGHT 2-COL STRETCH)
        ========================================================================== */
     .about-split {
       display: grid;
-      grid-template-columns: 1.2fr 1fr;
-      gap: 26px;
-      align-items: start;
+      grid-template-columns: 1.18fr 1fr;
+      gap: 24px;
+      align-items: stretch;
     }
 
     .about-card, .timeline-card {
@@ -1593,31 +1611,25 @@
       border-radius: var(--r-lg);
       padding: 32px;
       box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
 
-    .about-p {
-      font-size: 1.03rem;
-      color: var(--text-sub);
-      line-height: 1.76;
-      margin-bottom: 22px;
-    }
+    .about-p { font-size: 1.02rem; color: var(--text-sub); line-height: 1.74; margin-bottom: 20px; }
 
-    .focus-pills {
-      display: grid;
-      gap: 10px;
-      margin-bottom: 22px;
-    }
+    .focus-pills { display: grid; gap: 10px; margin-bottom: 20px; }
 
     .fp-item {
       display: flex;
       align-items: center;
       gap: 12px;
-      padding: 13px 16px;
+      padding: 12px 16px;
       border-radius: 14px;
       background: var(--card-subtle);
       border: 1px solid var(--border);
       font-weight: 700;
-      font-size: 0.91rem;
+      font-size: 0.9rem;
     }
 
     .dot-i { width: 9px; height: 9px; border-radius: 50%; background: #4f46e5; flex-shrink: 0; }
@@ -1636,7 +1648,7 @@
       align-items: center;
       justify-content: space-between;
       padding-bottom: 16px;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
       border-bottom: 1px solid var(--border);
     }
 
@@ -1658,7 +1670,7 @@
       position: relative;
       padding-left: 24px;
       display: grid;
-      gap: 24px;
+      gap: 22px;
     }
     .exp-rail::before {
       content: '';
@@ -1683,20 +1695,13 @@
       border: 3px solid var(--indigo);
     }
 
-    .er-date {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 700;
-      color: var(--indigo);
-      margin-bottom: 3px;
-    }
-
-    .er-role { font-size: 1.08rem; font-weight: 800; margin-bottom: 2px; }
-    .er-org { font-size: 0.89rem; font-weight: 700; margin-bottom: 6px; }
-    .er-desc { font-size: 0.88rem; color: var(--text-sub); line-height: 1.64; }
+    .er-date { font-family: var(--font-mono); font-size: 0.71rem; font-weight: 700; color: var(--indigo); margin-bottom: 3px; }
+    .er-role { font-size: 1.06rem; font-weight: 800; margin-bottom: 2px; }
+    .er-org { font-size: 0.88rem; font-weight: 700; margin-bottom: 6px; }
+    .er-desc { font-size: 0.87rem; color: var(--text-sub); line-height: 1.62; }
 
     /* ==========================================================================
-       06 // CAPABILITIES & CRAFT (WHAT I DO — BALANCED 3×2 AGENCY GRID)
+       06 // CAPABILITIES & CRAFT (HIGH-CONTRAST ICONS IN BOTH MODES)
        ========================================================================== */
     .craft-grid {
       display: grid;
@@ -1729,11 +1734,12 @@
       width: 44px;
       height: 44px;
       border-radius: 12px;
-      background: var(--indigo-soft);
-      color: var(--indigo);
+      background: linear-gradient(135deg, #4f46e5, #2563eb);
+      color: #ffffff;
       display: grid;
       place-items: center;
-      font-size: 1.25rem;
+      font-size: 1.2rem;
+      box-shadow: 0 6px 14px rgba(79, 70, 229, 0.24);
     }
 
     .cc-badge {
@@ -1746,34 +1752,16 @@
       border: 1px solid var(--border);
     }
 
-    .cc-title {
-      font-size: 1.08rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      margin-bottom: 4px;
-    }
-
-    .cc-sub {
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      font-weight: 700;
-      color: var(--indigo);
-      margin-bottom: 10px;
-    }
-
-    .cc-desc {
-      font-size: 0.88rem;
-      color: var(--text-sub);
-      line-height: 1.62;
-      margin-bottom: 16px;
-    }
+    .cc-title { font-size: 1.08rem; font-weight: 800; text-transform: uppercase; margin-bottom: 4px; }
+    .cc-sub { font-family: var(--font-mono); font-size: 0.7rem; font-weight: 700; color: var(--indigo); margin-bottom: 10px; }
+    .cc-desc { font-size: 0.88rem; color: var(--text-sub); line-height: 1.62; margin-bottom: 16px; }
 
     /* ==========================================================================
-       07 // COLLABORATION & DIRECT INQUIRY (7 + 5 SPLIT)
+       07 // COLLABORATION & DIRECT INQUIRY (MATCHED INPUT HEIGHTS & CLEAN URLS)
        ========================================================================== */
     .contact-split {
       display: grid;
-      grid-template-columns: 1.2fr 0.9fr;
+      grid-template-columns: 1.18fr 0.92fr;
       gap: 24px;
     }
 
@@ -1803,7 +1791,21 @@
       margin-bottom: 6px;
     }
 
-    .fg input, .fg select, .fg textarea {
+    .fg input, .fg select {
+      width: 100%;
+      height: 46px;
+      padding: 0 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border-strong);
+      background: var(--card-subtle);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 0.91rem;
+      outline: none;
+      transition: border-color 0.18s ease;
+    }
+
+    .fg textarea {
       width: 100%;
       padding: 12px 14px;
       border-radius: 12px;
@@ -1811,29 +1813,26 @@
       background: var(--card-subtle);
       color: var(--text);
       font-family: var(--font-sans);
-      font-size: 0.92rem;
+      font-size: 0.91rem;
       outline: none;
       transition: border-color 0.18s ease;
     }
     .fg input:focus, .fg select:focus, .fg textarea:focus { border-color: var(--indigo); }
 
-    .channels-stack {
-      display: grid;
-      gap: 14px;
-      align-content: start;
-    }
+    .channels-stack { display: grid; gap: 14px; align-content: start; }
 
     .ch-contact-card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: var(--r-md);
-      padding: 20px 22px;
+      padding: 18px 20px;
       box-shadow: var(--shadow-sm);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      gap: 12px;
       width: 100%;
+      min-width: 0;
       text-align: left;
       color: inherit;
       cursor: pointer;
@@ -1845,9 +1844,11 @@
       box-shadow: var(--shadow-card);
     }
 
+    .ccc-info { min-width: 0; flex: 1; }
+
     .ccc-lbl {
       font-family: var(--font-mono);
-      font-size: 0.68rem;
+      font-size: 0.67rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.07em;
@@ -1855,10 +1856,16 @@
       margin-bottom: 3px;
     }
 
-    .ccc-val { font-size: 0.98rem; font-weight: 800; word-break: break-all; }
+    .ccc-val {
+      font-size: 0.95rem;
+      font-weight: 800;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
 
     .avail-card {
-      padding: 22px;
+      padding: 20px 22px;
       border-radius: var(--r-md);
       background: linear-gradient(135deg, var(--emerald-soft), var(--card));
       border: 1px solid var(--emerald-border);
@@ -1868,7 +1875,7 @@
     footer {
       background: var(--sec-c);
       border-top: 1px solid var(--border);
-      padding: 38px 0 46px;
+      padding: 36px 0 44px;
     }
 
     .footer-top {
@@ -1888,66 +1895,86 @@
       justify-content: space-between;
       gap: 12px;
       font-family: var(--font-mono);
-      font-size: 0.73rem;
+      font-size: 0.72rem;
       color: var(--text-muted);
     }
 
-    /* Modals & Toast */
+    /* Modals & Centered Toast */
     .modal {
       position: fixed;
       inset: 0;
       z-index: 300;
-      background: rgba(8, 10, 17, 0.86);
+      background: rgba(8, 10, 17, 0.88);
       backdrop-filter: blur(10px);
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 20px;
+      padding: 16px;
     }
     .modal.open { display: flex; }
 
     .modal-win {
       width: 100%;
-      max-width: 920px;
-      background: #10131e;
+      max-width: 900px;
+      background: #0e111a;
       color: #f8fafc;
       border: 1px solid rgba(255, 255, 255, 0.16);
-      border-radius: 22px;
+      border-radius: 20px;
       overflow: hidden;
-      box-shadow: 0 32px 84px rgba(0, 0, 0, 0.7);
+      box-shadow: 0 32px 84px rgba(0, 0, 0, 0.75);
     }
-    .modal-win.vertical { max-width: 420px; }
+    .modal-win.vertical { max-width: 410px; }
 
     .mw-head {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      padding: 14px 18px;
+      gap: 10px;
+      padding: 13px 16px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     }
+    .mw-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
     .mw-close {
-      width: 34px;
-      height: 34px;
-      border-radius: 9px;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
       border: none;
       background: rgba(255, 255, 255, 0.1);
       color: #fff;
-      font-size: 1.2rem;
+      font-size: 1.15rem;
+      flex-shrink: 0;
       cursor: pointer;
     }
 
-    .mw-frame { aspect-ratio: 16 / 9; background: #000; }
-    .modal-win.vertical .mw-frame { aspect-ratio: 9 / 16; max-height: 76vh; }
-    .mw-frame iframe { width: 100%; height: 100%; border: 0; }
+    .mw-frame {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #05060a;
+    }
+    .modal-win.vertical .mw-frame { aspect-ratio: 9 / 16; max-height: 74vh; }
+    .mw-frame iframe {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      background: #05060a;
+    }
 
     .mw-foot {
-      padding: 12px 18px;
+      padding: 11px 16px;
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 10px;
       font-family: var(--font-mono);
-      font-size: 0.73rem;
+      font-size: 0.72rem;
       color: #94a3b8;
       border-top: 1px solid rgba(255, 255, 255, 0.1);
     }
@@ -1955,47 +1982,43 @@
     .ats-sheet {
       background: #ffffff;
       color: #0f172a;
-      padding: 36px;
+      padding: 32px;
       max-height: 78vh;
       overflow-y: auto;
-      font-size: 0.92rem;
+      font-size: 0.91rem;
       line-height: 1.56;
     }
-    .ats-sheet h2 { font-size: 1.82rem; font-weight: 800; margin-bottom: 2px; }
+    .ats-sheet h2 { font-size: 1.75rem; font-weight: 800; margin-bottom: 2px; }
     .ats-sheet .ar-role { color: #4f46e5; font-weight: 700; margin-bottom: 10px; }
-    .ats-sheet .ar-bar { font-size: 0.83rem; color: #475569; border-bottom: 2px solid #0f172a; padding-bottom: 12px; margin-bottom: 16px; }
-    .ats-sheet h4 { font-family: var(--font-mono); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; border-bottom: 1px solid #cbd5e1; padding-bottom: 4px; margin: 16px 0 8px; }
+    .ats-sheet .ar-bar { font-size: 0.82rem; color: #475569; border-bottom: 2px solid #0f172a; padding-bottom: 12px; margin-bottom: 16px; }
+    .ats-sheet h4 { font-family: var(--font-mono); font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; border-bottom: 1px solid #cbd5e1; padding-bottom: 4px; margin: 16px 0 8px; }
     .ats-sheet p { color: #334155; margin-bottom: 8px; }
 
     .toast {
       position: fixed;
-      bottom: 24px;
-      right: 24px;
+      bottom: 22px;
+      left: 50%;
+      transform: translate(-50%, 10px);
       z-index: 400;
-      padding: 12px 18px;
-      border-radius: 12px;
+      padding: 10px 18px;
+      border-radius: 999px;
       background: #0f172a;
       color: #ffffff;
       border: 1px solid #6366f1;
       font-family: var(--font-mono);
-      font-size: 0.78rem;
+      font-size: 0.75rem;
+      white-space: nowrap;
       box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
       opacity: 0;
-      transform: translateY(10px);
       pointer-events: none;
       transition: all 0.22s ease;
     }
-    .toast.show { opacity: 1; transform: translateY(0); }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
-    .reveal {
-      opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.55s ease, transform 0.55s ease;
-    }
-    .reveal.visible { opacity: 1; transform: translateY(0); }
-
+    /* Responsive Breakpoints */
     @media (max-width: 1180px) {
       .float-card { display: none; }
+      .mobile-hero-stats { display: flex; }
     }
 
     @media (max-width: 1040px) {
@@ -2004,16 +2027,16 @@
       .ai-lab-grid, .about-split, .contact-split { grid-template-columns: 1fr; }
     }
 
-    @media (max-width: 900px) {
+    @media (max-width: 940px) {
       .pill-dock {
         display: none;
         position: absolute;
-        top: 66px;
+        top: 60px;
         left: 16px;
         right: 16px;
         flex-direction: column;
-        border-radius: 20px;
-        padding: 14px;
+        border-radius: 18px;
+        padding: 12px;
         background: var(--card);
         box-shadow: var(--shadow-card);
       }
@@ -2022,12 +2045,35 @@
       .impact-bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
 
-    @media (max-width: 600px) {
+    @media (max-width: 620px) {
+      .container { padding: 0 16px; }
+      .brand-link { font-size: 0.94rem; gap: 5px; }
+      .suite-chip { height: 22px; padding: 0 5px; font-size: 0.65rem; }
+      .resume-pill-btn { display: none; }
+      .talk-pill-btn { padding: 7px 11px; font-size: 0.67rem; }
+      .theme-btn, .burger-btn { width: 33px; height: 33px; }
+      .nav-ctas { gap: 5px; }
+
       .status-row { justify-content: center; }
+      .status-glass { font-size: 0.62rem; padding: 5px 10px; text-align: center; }
+      .monitor-stage { padding-top: 52px; }
+      .studio-monitor { padding: 11px; border-radius: 20px; }
+      .mon-top { flex-direction: column; align-items: stretch; gap: 6px; }
+      .mon-controls { justify-content: space-between; }
+      .mon-seq-row span:last-child { display: none; }
+      .mon-hud { padding: 10px; }
+      .hud-tag-right { display: none; }
+      .mon-play-trigger { width: 46px; height: 46px; }
+      .mon-foot div:last-child { display: none; }
+
       .yt-grid, .craft-grid, .network-grid, .ai-spec-strip, .f-grid { grid-template-columns: 1fr; }
       .v916-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-      .resume-pill-btn span { display: none; }
-      .studio-monitor { padding: 12px; border-radius: 22px; }
+      .v916-card { padding: 8px; border-radius: 16px; }
+      .v916-play { width: 40px; height: 40px; }
+      .v916-title { font-size: 0.81rem; }
+      .v916-foot { font-size: 0.64rem; }
+      .ccc-val { font-size: 0.84rem; }
+      .ats-sheet { padding: 20px; }
     }
 
     @media print {
@@ -2076,7 +2122,7 @@
 
   <main>
     <!-- ======================================================================
-         2. HERO — LUMINOUS AURORA GRID + UPGRADED NLE STUDIO MONITOR
+         2. HERO — CLEAR VISIBLE PORTFOLIO HEADER + PROPORTIONED STUDIO MONITOR
          ====================================================================== -->
     <section class="hero" id="hero">
       <div class="aurora-orb ao-1"></div>
@@ -2090,12 +2136,12 @@
             <span>VIDEO EDITOR • AI AGENT BUILDER • AI AUTOMATION</span>
           </div>
           <div class="status-glass">
-            <span>DOORDRASHTI NEWS • 242K+ SHORTS VIEWS • </span>
+            <span>DOORDRASTI NEWS • 242K+ SHORTS VIEWS • </span>
             <span style="color:var(--indigo);">MBA MEDIA</span>
           </div>
         </div>
 
-        <!-- Centerpiece Studio Monitor + Watermark + Outer Floating Widgets -->
+        <!-- Centerpiece Studio Monitor + Clear Visible PORTFOLIO Display Word -->
         <div class="monitor-stage">
           <div class="hero-watermark" aria-hidden="true">PORTFOLIO</div>
 
@@ -2103,26 +2149,26 @@
           <div class="float-card fc-top-left" aria-hidden="true">
             <div class="spin-reel"></div>
             <div>
-              <div style="font-family:var(--font-mono);font-size:0.64rem;font-weight:700;color:var(--rec);">● ON AIR SUITE</div>
-              <div style="font-weight:800;font-size:0.82rem;">MASTER CUT</div>
-              <div style="font-family:var(--font-mono);font-size:0.63rem;color:var(--text-muted);" id="ist-clock">BHOPAL IST</div>
+              <div style="font-family:var(--font-mono);font-size:0.62rem;font-weight:700;color:var(--rec);">● ON AIR SUITE</div>
+              <div style="font-weight:800;font-size:0.8rem;">MASTER CUT</div>
+              <div style="font-family:var(--font-mono);font-size:0.62rem;color:var(--text-muted);" id="ist-clock">BHOPAL IST</div>
             </div>
           </div>
 
           <!-- Outer Floating Widget 2 -->
           <div class="float-card fc-top-right" aria-hidden="true">
             <div style="color:var(--emerald);margin-bottom:2px;">🔥 242K+ VIRAL VIEWS</div>
-            <div style="font-size:0.63rem;color:var(--text-muted);font-weight:600;">82K+ Peak Single Short</div>
+            <div style="font-size:0.62rem;color:var(--text-muted);font-weight:600;">82K+ Peak Single Short</div>
           </div>
 
           <!-- Outer Floating Widget 3 -->
           <div class="float-card fc-bot-left" aria-hidden="true">
             <div style="color:var(--indigo);font-weight:700;margin-bottom:4px;">RETENTION CURVE</div>
-            <svg width="112" height="30" viewBox="0 0 112 30" fill="none">
-              <path d="M4 26 C 28 24, 38 5, 108 4" stroke="#4f46e5" stroke-width="2.5" stroke-linecap="round"/>
-              <circle cx="48" cy="12" r="4" fill="#ff3b00"/>
+            <svg width="108" height="28" viewBox="0 0 108 28" fill="none">
+              <path d="M4 24 C 26 22, 36 5, 104 4" stroke="#4f46e5" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="46" cy="11" r="4" fill="#ff3b00"/>
             </svg>
-            <div style="font-size:0.61rem;color:var(--text-muted);">HOOK LOCK &lt; 0:03s</div>
+            <div style="font-size:0.6rem;color:var(--text-muted);">HOOK LOCK &lt; 0:03s</div>
           </div>
 
           <!-- Outer Floating Widget 4 -->
@@ -2131,11 +2177,11 @@
             <span class="suite-chip chip-ai">AI</span>
             <div>
               <div>AI + PREMIERE</div>
-              <div style="font-size:0.62rem;color:var(--text-muted);font-weight:500;">Agents &amp; Coding</div>
+              <div style="font-size:0.61rem;color:var(--text-muted);font-weight:500;">Agents &amp; Coding</div>
             </div>
           </div>
 
-          <!-- Centerpiece NLE Studio Monitor -->
+          <!-- Centerpiece NLE Studio Monitor (All 5 Clips are 16:9 Full-Bleed HD!) -->
           <div class="studio-monitor">
             <div class="mon-top">
               <div class="mon-brand">
@@ -2144,7 +2190,7 @@
               </div>
               <div class="mon-controls">
                 <button type="button" class="mon-btn" id="prev-clip-btn" title="Previous clip">◀</button>
-                <span class="mon-tc" id="mon-tc">00:01:12:04</span>
+                <span class="mon-tc" id="mon-tc">00:00:34:12</span>
                 <button type="button" class="mon-btn" id="next-clip-btn" title="Next clip">▶</button>
                 <button type="button" class="mon-btn" id="scrub-toggle">⏸ AUTO-SCRUB</button>
               </div>
@@ -2152,13 +2198,13 @@
 
             <div class="mon-seq-row">
               <div class="mon-seq-file">
-                <span class="suite-chip chip-pr" style="height:21px;font-size:0.65rem;padding:0 6px;">Pr</span>
+                <span class="suite-chip chip-pr" style="height:20px;font-size:0.63rem;padding:0 6px;">Pr</span>
                 <span id="mon-seq-name">SEQ_01_GLOBAL_BLINK_SHIPS.prproj</span>
               </div>
               <span>1080P HD • STEREO 48KHZ</span>
             </div>
 
-            <!-- Real HD Video Screen -->
+            <!-- Real 16:9 HD Video Screen -->
             <div class="mon-screen" id="mon-screen" data-play="xL4bVbk-WWQ" data-mode="video" data-title="37 Indian Ships Stuck — ₹2,000 का Cylinder!" data-url="https://youtu.be/xL4bVbk-WWQ">
               <img id="mon-img" src="https://img.youtube.com/vi/xL4bVbk-WWQ/maxresdefault.jpg" alt="Featured Master Cut by Rohit Verma" />
               <div class="mon-hud">
@@ -2171,40 +2217,34 @@
                     <div class="mon-kicker" id="mon-kicker">CLIP 01 // GEOPOLITICS &amp; ENERGY</div>
                     <div class="mon-clip-title" id="mon-title">37 Indian Ships Stuck — ₹2,000 का Cylinder!</div>
                   </div>
-                  <span style="font-family:var(--font-mono);font-size:0.67rem;color:#cbd5e1;white-space:nowrap;">CLICK TO PLAY ▶</span>
+                  <span style="font-family:var(--font-mono);font-size:0.64rem;color:#cbd5e1;white-space:nowrap;">PLAY ▶</span>
                 </div>
               </div>
               <div class="mon-play-trigger" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 21 12 7 20 7 4"/></svg>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 21 12 7 20 7 4"/></svg>
               </div>
             </div>
 
-            <!-- Multi-Track Interactive Timeline -->
+            <!-- 100% Synchronized 5-Zone Timeline (Playhead Matches Active Clip!) -->
             <div class="mon-timeline" id="mon-timeline">
               <div class="tl-playhead" id="tl-playhead"></div>
 
               <div class="tl-row">
-                <span class="tl-label">V3</span>
-                <div class="tl-lane">
-                  <div class="tl-clip tc-indigo active" data-cidx="0">01_Ships_Crisis_Hook.prproj</div>
-                  <div class="tl-clip tc-purple" data-cidx="1">02_Operation_Red_Light_Docu</div>
-                </div>
-              </div>
-
-              <div class="tl-row">
                 <span class="tl-label">V2</span>
                 <div class="tl-lane">
-                  <div class="tl-clip tc-cyan" data-cidx="2">03_Ujjain_82K_Viral_Short</div>
-                  <div class="tl-clip tc-amber" data-cidx="3">04_BRICS_Pay_Explainer</div>
-                  <div class="tl-clip tc-rose" data-cidx="4">05_MP_Election_News_Pkg</div>
+                  <div class="tl-clip tc-0 active" data-cidx="0">01_Ships_Crisis</div>
+                  <div class="tl-clip tc-1" data-cidx="1">02_Red_Light_Doc</div>
+                  <div class="tl-clip tc-2" data-cidx="2">03_BRICS_Pay</div>
+                  <div class="tl-clip tc-3" data-cidx="3">04_MP_Election</div>
+                  <div class="tl-clip tc-4" data-cidx="4">05_OBC_Protest</div>
                 </div>
               </div>
 
               <div class="tl-row">
                 <span class="tl-label">V1</span>
                 <div class="tl-lane">
-                  <div class="tl-clip tc-blue" data-cidx="0">AI_Agent_Research_Script_Sync</div>
-                  <div class="tl-clip tc-teal" data-cidx="3">Premiere_Master_Color_Audio</div>
+                  <div class="tl-clip tc-base-a" data-cidx="0">AI_Agent_Research_Script_Sync</div>
+                  <div class="tl-clip tc-base-b" data-cidx="3">Premiere_Color_Master</div>
                 </div>
               </div>
 
@@ -2216,18 +2256,24 @@
 
             <div class="mon-foot">
               <div><span class="mon-sig">Rohit Verma</span> &nbsp;•&nbsp; AI-POWERED EDIT SUITE</div>
-              <div style="font-family:var(--font-mono);font-size:0.67rem;">CLICK ANY TIMELINE CLIP TO PREVIEW</div>
+              <div style="font-family:var(--font-mono);font-size:0.64rem;">CLICK ANY CLIP TO SCRUB &amp; PREVIEW</div>
             </div>
           </div>
         </div>
 
-        <!-- Lower Hero Headline & CTAs -->
+        <!-- Lower Hero Headline & CTAs (Visible Above the Fold on Laptop!) -->
         <div class="hero-editorial">
           <div class="serif-role-pill">Social Media Executive at DoorDrasti News &amp; AI Media Builder</div>
           <h1 class="hero-h1">ROHIT VERMA</h1>
           <p class="hero-bio">
             MBA in Media Management graduate crafting <span class="hl-line">scroll-stopping YouTube &amp; broadcast edits</span>, powered by <span class="hl-line">custom AI Agents</span>, <span class="hl-line">AI Video Editing</span>, <span class="hl-line">AI Automation</span>, and <span class="hl-line">AI Coding</span>.
           </p>
+
+          <div class="mobile-hero-stats">
+            <span class="mhs-pill">🔥 242K+ Shorts Views</span>
+            <span class="mhs-pill">🎬 23+ Live Cuts</span>
+            <span class="mhs-pill">🤖 AI Agents + Pr</span>
+          </div>
 
           <div class="hero-btn-row">
             <a href="#work" class="btn-hero-solid">View My Work ↘</a>
@@ -2241,15 +2287,15 @@
     </section>
 
     <!-- ======================================================================
-         01 // SELECTED YOUTUBE WORK (11 HD LONG-FORM CUTS)
+         01 // SELECTED YOUTUBE WORK (11 HD CUTS + ARCHIVE CARD = 12 BALANCED)
          ====================================================================== -->
     <section id="work" class="sec bg-a">
       <div class="container">
-        <div class="sec-top reveal">
+        <div class="sec-top">
           <div>
             <span class="idx-pill">01 // SELECTED WORK • 11 HD YOUTUBE PREVIEWS</span>
             <h2 class="h2-display">SELECTED YOUTUBE WORK</h2>
-            <p class="sec-lead">High-retention explainers, investigative documentaries, and daily broadcast news packages across <strong>The Global Blink</strong>, <strong>DoorDrasti News</strong>, and <strong>The Sach Talks</strong>.</p>
+            <p class="sec-lead">Unobstructed 16:9 HD thumbnails across <strong>The Global Blink</strong>, <strong>DoorDrasti News</strong>, and <strong>The Sach Talks</strong>. Click any cut to play.</p>
           </div>
           <div class="filter-pills" id="yt-filters"></div>
         </div>
@@ -2259,23 +2305,23 @@
     </section>
 
     <!-- ======================================================================
-         02 // VIRAL 9:16 SHORTS & INSTAGRAM REELS (12 VERTICAL CUTS)
+         02 // VIRAL 9:16 SHORTS & INSTAGRAM REELS (12 REAL PHOTO COVER CARDS)
          ====================================================================== -->
     <section id="shorts" class="sec bg-b">
       <div class="container">
-        <div class="sec-top reveal">
+        <div class="sec-top">
           <div>
             <span class="idx-pill">02 // VERTICAL 9:16 STAGE • 242K+ TOP SHORTS VIEWS</span>
             <h2 class="h2-display">VIRAL SHORTS &amp; CAMPAIGN REELS</h2>
-            <p class="sec-lead">Featuring the <strong>Top 5 Most Popular DoorDrasti News Shorts (82K+, 48K+, 39K+, 39K+, 34K+ views)</strong> alongside <strong>7 Pratinav School Instagram Reels (1,422+ likes)</strong>.</p>
+            <p class="sec-lead">Featuring the <strong>Top 5 Most Popular DoorDrasti News Shorts (82K+, 48K+, 39K+, 39K+, 34K+ views)</strong> and <strong>7 Pratinav School Instagram Reels (1,422+ likes)</strong> with real video covers.</p>
           </div>
           <div class="filter-pills" id="v916-filters"></div>
         </div>
 
         <div class="v916-grid" id="v916-grid"></div>
 
-        <div class="tech-spec-bar reveal">
-          <span>FORMAT: 9:16 VERTICAL (1080×1920)</span>
+        <div class="tech-spec-bar">
+          <span>FORMAT: NATIVE 9:16 VERTICAL (1080×1920)</span>
           <span>TOP 5 VIRAL SHORTS: 242,000+ VIEWS</span>
           <span>PIPELINE: PREMIERE PRO + AI VIDEO WORKFLOWS</span>
           <a href="https://www.youtube.com/@DoorDrastiNewsmp/shorts" target="_blank" rel="noopener noreferrer" style="color:var(--indigo);font-weight:700;">@DoorDrastiNewsmp/shorts ↗</a>
@@ -2288,17 +2334,16 @@
          ====================================================================== -->
     <section id="ai-lab" class="sec bg-c">
       <div class="container">
-        <div class="sec-top reveal">
+        <div class="sec-top">
           <div>
             <span class="idx-pill">03 // NEXT-GEN AI MEDIA STACK</span>
             <h2 class="h2-display">AI AGENTS, VIDEO &amp; AUTOMATION</h2>
-            <p class="sec-lead">Replacing slow manual bottlenecks with custom AI agents, AI-assisted video editing, automated content pipelines, and AI-coded creator tools.</p>
+            <p class="sec-lead">Replacing manual bottlenecks with custom AI agents, AI-assisted video editing, automated content pipelines, and AI-coded creator tools.</p>
           </div>
           <span class="live-pill">● LIVE HYBRID WORKFLOW</span>
         </div>
 
-        <!-- 4-Column Pipeline Spec Strip (Auto-Cycling Highlight) -->
-        <div class="ai-spec-strip reveal" id="ai-pipe-strip">
+        <div class="ai-spec-strip" id="ai-pipe-strip">
           <div class="ai-spec-tile active-pipe">
             <div class="ast-kicker">01 / AI AGENT BUILDING</div>
             <div class="ast-val">Autonomous Research &amp; Story Discovery</div>
@@ -2317,8 +2362,7 @@
           </div>
         </div>
 
-        <!-- 4 Detailed AI Capability Cards -->
-        <div class="ai-lab-grid reveal">
+        <div class="ai-lab-grid">
           <article class="ai-lab-card">
             <div class="alc-head">
               <div class="alc-icon">🤖</div>
@@ -2380,7 +2424,7 @@
           </article>
         </div>
 
-        <div class="ai-cta-banner reveal">
+        <div class="ai-cta-banner">
           <div>
             <div style="font-family:var(--font-mono);font-size:0.72rem;color:#a5b4fc;margin-bottom:4px;">AI × MEDIA PRODUCTION</div>
             <h3 style="font-size:1.35rem;font-weight:800;">Want Faster, Smarter Video &amp; Content Workflows?</h3>
@@ -2391,18 +2435,18 @@
     </section>
 
     <!-- ======================================================================
-         04 // MEDIA NETWORK & AUDIENCE IMPACT
+         04 // CHANNELS & AUDIENCE IMPACT
          ====================================================================== -->
     <section id="channels" class="sec bg-b">
       <div class="container">
-        <div class="sec-top reveal">
+        <div class="sec-top">
           <div>
             <span class="idx-pill">04 // CHANNELS &amp; AUDIENCE IMPACT</span>
-            <h2 class="h2-serif">Trusted Across News &amp; Creator Channels</h2>
+            <h2 class="h2-display">TRUSTED ACROSS NEWS &amp; CREATOR CHANNELS</h2>
           </div>
         </div>
 
-        <div class="impact-bento reveal">
+        <div class="impact-bento">
           <div class="impact-tile">
             <div class="impact-num accent">242K+</div>
             <div class="impact-lbl">Top 5 Viral Shorts Views</div>
@@ -2421,7 +2465,7 @@
           </div>
         </div>
 
-        <div class="network-grid reveal">
+        <div class="network-grid">
           <article class="net-card nc-2">
             <div>
               <div class="net-avatar">DD</div>
@@ -2478,14 +2522,14 @@
     </section>
 
     <!-- ======================================================================
-         05 // ABOUT ME & VERIFIED TRACK RECORD (FULL ON-PAGE RESUME)
+         05 // ABOUT ME & VERIFIED TRACK RECORD (EQUAL-HEIGHT COLUMNS)
          ====================================================================== -->
     <section id="about" class="sec bg-a">
       <div class="container">
-        <div class="sec-top reveal">
+        <div class="sec-top">
           <div>
             <span class="idx-pill">05 // BIOGRAPHY &amp; FULL RESUME</span>
-            <h2 class="h2-serif">About Me</h2>
+            <h2 class="h2-display">ABOUT ME &amp; TRACK RECORD</h2>
           </div>
           <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
             <span class="suite-chip chip-pr">Pr</span>
@@ -2495,54 +2539,63 @@
           </div>
         </div>
 
-        <div class="about-split reveal">
+        <div class="about-split">
           <div class="about-card">
-            <p class="about-p">
-              A passionate and driven <strong>MBA graduate specializing in Media Management</strong> with hands-on experience in journalism, team leadership, digital content creation, and <strong>AI-powered media automation</strong>. Managed growing YouTube channels and multi-platform news and brand campaigns while building next-generation AI content systems.
-            </p>
+            <div>
+              <p class="about-p">
+                A passionate and driven <strong>MBA graduate specializing in Media Management</strong> with hands-on experience in journalism, team leadership, digital content creation, and <strong>AI-powered media automation</strong>. Managed growing YouTube channels and multi-platform news and brand campaigns while building next-generation AI content systems.
+              </p>
 
-            <div class="focus-pills">
-              <div class="fp-item">
-                <span class="dot-i"></span>
-                <span>High-Retention YouTube, Broadcast News &amp; 9:16 Viral Editing</span>
-              </div>
-              <div class="fp-item">
-                <span class="dot-e"></span>
-                <span>AI Agent Building, AI Video Editing &amp; Content Automation</span>
-              </div>
-              <div class="fp-item">
-                <span class="dot-o"></span>
-                <span>AI Coding, Multi-Platform Social Strategy &amp; Brand Leadership</span>
+              <div class="focus-pills">
+                <div class="fp-item">
+                  <span class="dot-i"></span>
+                  <span>High-Retention YouTube, Broadcast News &amp; 9:16 Viral Editing</span>
+                </div>
+                <div class="fp-item">
+                  <span class="dot-e"></span>
+                  <span>AI Agent Building, AI Video Editing &amp; Content Automation</span>
+                </div>
+                <div class="fp-item">
+                  <span class="dot-o"></span>
+                  <span>AI Coding, Multi-Platform Social Strategy &amp; Brand Leadership</span>
+                </div>
               </div>
             </div>
 
             <div class="mba-banner">
               <div style="font-family:var(--font-mono);font-size:0.69rem;font-weight:700;color:var(--indigo);text-transform:uppercase;margin-bottom:4px;">EDUCATION • COMPLETED</div>
-              <div style="font-size:1.16rem;font-weight:800;margin-bottom:4px;">MBA in Media Management</div>
-              <div style="font-size:0.9rem;color:var(--text-sub);">Makhanlal Chaturvedi National University of Journalism and Communication (MCU), Bhopal</div>
+              <div style="font-size:1.15rem;font-weight:800;margin-bottom:4px;">MBA in Media Management</div>
+              <div style="font-size:0.89rem;color:var(--text-sub);">Makhanlal Chaturvedi National University of Journalism and Communication (MCU), Bhopal</div>
             </div>
           </div>
 
           <div class="timeline-card">
-            <div class="tl-head">
-              <span style="font-family:var(--font-mono);font-size:0.76rem;font-weight:700;letter-spacing:0.08em;">EXPERIENCE OVERVIEW</span>
-              <span class="live-pill">● PRESENT</span>
+            <div>
+              <div class="tl-head">
+                <span style="font-family:var(--font-mono);font-size:0.75rem;font-weight:700;letter-spacing:0.08em;">EXPERIENCE OVERVIEW</span>
+                <span class="live-pill">● ACTIVE</span>
+              </div>
+
+              <div class="exp-rail">
+                <div class="er-node">
+                  <div class="er-date">JUNE 2026 – PRESENT</div>
+                  <div class="er-role">Social Media Executive</div>
+                  <div class="er-org">DoorDrasti News (Dizidrashti Media Network Pvt. Ltd.)</div>
+                  <p class="er-desc">Reporting directly to the Creative Director, editing video content for digital, television, and commercial platforms, and managing daily news and social media distribution.</p>
+                </div>
+
+                <div class="er-node">
+                  <div class="er-date">JULY 2024 – AUGUST 2026</div>
+                  <div class="er-role">Social Media Executive</div>
+                  <div class="er-org">The Pratinav School</div>
+                  <p class="er-desc">Handling social media profiles, creating content, running targeted outreach, and managing the overall online presence and branding for the school.</p>
+                </div>
+              </div>
             </div>
 
-            <div class="exp-rail">
-              <div class="er-node">
-                <div class="er-date">JUNE 2026 – PRESENT</div>
-                <div class="er-role">Social Media Executive</div>
-                <div class="er-org">DoorDrasti News (Dizidrashti Media Network Pvt. Ltd.)</div>
-                <p class="er-desc">Reporting directly to the Creative Director, editing video content for digital, television, and commercial platforms, and managing daily news and social media distribution.</p>
-              </div>
-
-              <div class="er-node">
-                <div class="er-date">JULY 2024 – AUGUST 2026</div>
-                <div class="er-role">Social Media Executive</div>
-                <div class="er-org">The Pratinav School</div>
-                <p class="er-desc">Handling social media profiles, creating content, running targeted outreach, and managing the overall online presence and branding for the school.</p>
-              </div>
+            <div style="margin-top:22px;padding-top:14px;border-top:1px solid var(--border);font-family:var(--font-mono);font-size:0.7rem;color:var(--text-muted);display:flex;justify-content:space-between;">
+              <span>CORE SUITE: PREMIERE PRO + AI STACK</span>
+              <span>BHOPAL, INDIA</span>
             </div>
           </div>
         </div>
@@ -2554,7 +2607,7 @@
          ====================================================================== -->
     <section id="skills" class="sec bg-b">
       <div class="container">
-        <div class="sec-top reveal">
+        <div class="sec-top">
           <div>
             <span class="idx-pill">06 // CAPABILITIES &amp; CRAFT</span>
             <h2 class="h2-display">WHAT I DO</h2>
@@ -2562,7 +2615,7 @@
           </div>
         </div>
 
-        <div class="craft-grid reveal">
+        <div class="craft-grid">
           <article class="craft-card">
             <div class="cc-top">
               <div class="cc-icon">🎬</div>
@@ -2661,7 +2714,7 @@
          ====================================================================== -->
     <section id="contact" class="sec bg-a">
       <div class="container">
-        <div class="sec-top reveal">
+        <div class="sec-top">
           <div>
             <span class="idx-pill">07 // COLLABORATION &amp; INQUIRY</span>
             <h2 class="h2-display">LET’S WORK TOGETHER</h2>
@@ -2669,7 +2722,7 @@
           </div>
         </div>
 
-        <div class="contact-split reveal">
+        <div class="contact-split">
           <form class="form-box" id="inquiry-form">
             <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center;margin-bottom:20px;">
               <strong style="font-size:1.05rem;">SEND A DIRECT INQUIRY</strong>
@@ -2679,15 +2732,15 @@
             <div class="f-grid">
               <div class="fg">
                 <label for="f-name">Your Name / Organization *</label>
-                <input id="f-name" type="text" placeholder="e.g. Rahul Verma / Media Studio" required />
+                <input id="f-name" type="text" placeholder="e.g. Rahul Sharma / Studio" required />
               </div>
               <div class="fg">
                 <label for="f-cat">Category</label>
                 <select id="f-cat">
-                  <option value="Full-Time Role (Video Editor / Social Media)">Full-Time Role (Video Editor / Social Media)</option>
-                  <option value="AI Video Editing & Content Automation">AI Video Editing &amp; Content Automation</option>
-                  <option value="AI Agent / Custom Workflow Build">AI Agent / Custom Workflow Build</option>
-                  <option value="YouTube / Reels Editing Project">YouTube / Reels Editing Project</option>
+                  <option value="Full-Time Media / Editing Role">Full-Time Media / Editing Role</option>
+                  <option value="AI Video & Automation">AI Video &amp; Automation</option>
+                  <option value="AI Agent / Workflow Build">AI Agent / Workflow Build</option>
+                  <option value="YouTube / Reels Project">YouTube / Reels Project</option>
                 </select>
               </div>
             </div>
@@ -2698,14 +2751,14 @@
             </div>
 
             <div style="display:flex;flex-wrap:wrap;gap:10px;">
-              <button type="submit" class="btn-hero-solid">💬 Send Inquiry on WhatsApp ↗</button>
+              <button type="submit" class="btn-hero-solid">💬 Send on WhatsApp ↗</button>
               <button type="button" class="btn-hero-glass" id="email-btn">✉ Send via Email</button>
             </div>
           </form>
 
           <div class="channels-stack">
             <button type="button" class="ch-contact-card" data-copy="rohitverma90394871@gmail.com">
-              <div>
+              <div class="ccc-info">
                 <div class="ccc-lbl">Direct Email (Click to Copy)</div>
                 <div class="ccc-val">rohitverma90394871@gmail.com</div>
               </div>
@@ -2713,7 +2766,7 @@
             </button>
 
             <button type="button" class="ch-contact-card" data-copy="+91 8269248330">
-              <div>
+              <div class="ccc-info">
                 <div class="ccc-lbl">Phone &amp; WhatsApp (Click to Copy)</div>
                 <div class="ccc-val">+91 8269248330</div>
               </div>
@@ -2721,7 +2774,7 @@
             </button>
 
             <a class="ch-contact-card" href="https://www.youtube.com/@DoorDrastiNewsmp/shorts" target="_blank" rel="noopener noreferrer">
-              <div>
+              <div class="ccc-info">
                 <div class="ccc-lbl">YouTube News Shorts Channel</div>
                 <div class="ccc-val">youtube.com/@DoorDrastiNewsmp</div>
               </div>
@@ -2764,13 +2817,13 @@
   <div class="modal" id="media-modal" role="dialog" aria-modal="true" aria-labelledby="mm-title">
     <div class="modal-win" id="mm-win">
       <div class="mw-head">
-        <strong id="mm-title" style="font-size:0.94rem;">Playing Video</strong>
+        <strong class="mw-title" id="mm-title">Playing Video</strong>
         <button type="button" class="mw-close" id="mm-close" aria-label="Close">×</button>
       </div>
       <div class="mw-frame" id="mm-frame"></div>
       <div class="mw-foot">
         <span id="mm-note">ESC TO CLOSE</span>
-        <a id="mm-ext" href="#" target="_blank" rel="noopener noreferrer" style="color:#818cf8;font-weight:700;">OPEN ORIGINAL ↗</a>
+        <a id="mm-ext" href="#" target="_blank" rel="noopener noreferrer" style="color:#818cf8;font-weight:700;white-space:nowrap;">OPEN ON APP ↗</a>
       </div>
     </div>
   </div>
@@ -2779,9 +2832,9 @@
   <div class="modal" id="resume-modal" role="dialog" aria-modal="true" aria-label="Rohit Verma ATS Resume">
     <div class="modal-win" style="max-width:790px;">
       <div class="mw-head">
-        <strong style="font-size:0.95rem;">Rohit Verma — ATS Resume</strong>
-        <div style="display:flex;gap:8px;align-items:center;">
-          <button type="button" class="talk-pill-btn" onclick="window.print()" style="background:#4f46e5;color:#fff;border:none;cursor:pointer;">🖨 Print / Save PDF</button>
+        <strong class="mw-title">Rohit Verma — ATS Resume</strong>
+        <div style="display:flex;gap:8px;align-items:center;flex-shrink:0;">
+          <button type="button" class="talk-pill-btn" onclick="window.print()" style="background:#4f46e5;color:#fff;border:none;cursor:pointer;">🖨 Print / PDF</button>
           <button type="button" class="mw-close" id="rm-close" aria-label="Close">×</button>
         </div>
       </div>
@@ -2814,43 +2867,44 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
+    /* All 5 Monitor Clips are True 16:9 Full-Bleed HD Cuts (Zero 9:16 Pillarboxing!) */
     const MONITOR_CLIPS = [
-      { id: "xL4bVbk-WWQ", mode: "video", ch: "THE GLOBAL BLINK • EXPLAINER", tag: "HIGH-RETENTION CUT", kicker: "CLIP 01 // GEOPOLITICS & ENERGY", title: "37 Indian Ships Stuck — ₹2,000 का Cylinder!", seq: "SEQ_01_GLOBAL_BLINK_SHIPS.prproj" },
-      { id: "Ax6o19YsKmM", mode: "video", ch: "THE SACH TALKS • DOCUMENTARY", tag: "INVESTIGATIVE CUT", kicker: "CLIP 02 // DEEP-DIVE STORY", title: "Bihar Orchestra Culture का सबसे काला सच | Operation Red Light", seq: "SEQ_02_OPERATION_RED_LIGHT.prproj" },
-      { id: "SaYTccgapG8", mode: "short", ch: "DOORDRASHTI NEWS • #1 VIRAL SHORT", tag: "🔥 82K+ VIEWS", kicker: "CLIP 03 // VIRAL SHORT-FORM", title: "उज्जैन में नागचंद्रेश्वर मंदिर के दरवाजे खुले | नाग पंचमी", seq: "SEQ_03_UJJAIN_82K_SHORT.prproj" },
-      { id: "uNsRZjDkynY", mode: "video", ch: "THE GLOBAL BLINK • ECONOMY", tag: "EXPLAINER PACING", kicker: "CLIP 04 // GLOBAL FINANCE", title: "BRICS Pay kya hai?", seq: "SEQ_04_BRICS_PAY_MASTER.prproj" },
-      { id: "TdtxGWtKVyw", mode: "video", ch: "DOORDRASHTI NEWS • BROADCAST", tag: "NEWSROOM PACKAGE", kicker: "CLIP 05 // STATE DESK", title: "MP पंचायत चुनाव 2027: अप्रैल-मई में वोटिंग के संकेत", seq: "SEQ_05_MP_ELECTION_PKG.prproj" }
+      { id: "xL4bVbk-WWQ", ch: "THE GLOBAL BLINK • EXPLAINER", tag: "HIGH-RETENTION CUT", kicker: "CLIP 01 // GEOPOLITICS & ENERGY", title: "37 Indian Ships Stuck — ₹2,000 का Cylinder!", seq: "SEQ_01_GLOBAL_BLINK_SHIPS.prproj", pos: 11 },
+      { id: "Ax6o19YsKmM", ch: "THE SACH TALKS • DOCUMENTARY", tag: "INVESTIGATIVE CUT", kicker: "CLIP 02 // DEEP-DIVE STORY", title: "Bihar Orchestra Culture का सबसे काला सच | Operation Red Light", seq: "SEQ_02_OPERATION_RED_LIGHT.prproj", pos: 29 },
+      { id: "uNsRZjDkynY", ch: "THE GLOBAL BLINK • ECONOMY", tag: "EXPLAINER PACING", kicker: "CLIP 03 // GLOBAL FINANCE", title: "BRICS Pay kya hai?", seq: "SEQ_03_BRICS_PAY_MASTER.prproj", pos: 48 },
+      { id: "TdtxGWtKVyw", ch: "DOORDRASTI NEWS • BROADCAST", tag: "NEWSROOM PACKAGE", kicker: "CLIP 04 // STATE DESK", title: "MP पंचायत चुनाव 2027: अप्रैल-मई में वोटिंग के संकेत", seq: "SEQ_04_MP_ELECTION_PKG.prproj", pos: 67 },
+      { id: "oLZ2Se5xdKY", ch: "DOORDRASTI NEWS • GROUND REPORT", tag: "BREAKING BULLETIN", kicker: "CLIP 05 // BHOPAL DESK", title: "भोपाल में ओबीसी आरक्षण को लेकर प्रदर्शन जारी | नियुक्तियों की मांग तेज", seq: "SEQ_05_BHOPAL_GROUND_REPORT.prproj", pos: 85 }
     ];
 
     const YT_VIDEOS = [
-      { id: "xL4bVbk-WWQ", title: "37 Indian Ships Stuck — ₹2,000 का Cylinder!", channel: "The Global Blink", spec: "Premiere Pro + AI Research • Explainer" },
-      { id: "sCSk1TkwmVE", title: "Delhi की सफाई का सच क्या है?", channel: "The Global Blink", spec: "Premiere Pro • Civic Deep-Dive" },
-      { id: "uNsRZjDkynY", title: "BRICS Pay kya hai?", channel: "The Global Blink", spec: "Premiere Pro • Global Economy" },
-      { id: "yzOZDTrzDVw", title: "Nishant Kumar Ko Itni Badi Post Kyun Mili?", channel: "The Global Blink", spec: "Premiere Pro • Political Explainer" },
-      { id: "h41FKGfaqMA", title: "Lakshmir Bhandar Scheme vs Corruption | 2026 में कौन जीतेगा?", channel: "The Global Blink", spec: "Premiere Pro • Election Analysis" },
-      { id: "Ax6o19YsKmM", title: "Bihar Orchestra Culture का सबसे काला सच | Operation Red Light", channel: "The Sach Talks", spec: "Premiere Pro • Investigative Documentary" },
-      { id: "vNh-wNAYQsA", title: "आखिर क्यों झुके मोदी? | 12 घंटे में बदल गया पूरा खेल!", channel: "The Sach Talks", spec: "Premiere Pro • Fast-Paced Commentary" },
-      { id: "VczDS1zizsY", title: "उज्जैन में आसाराम बापू की तबीयत बिगड़ी, पंचकर्म उपचार टला", channel: "DoorDrasti News", spec: "Broadcast & Digital • Breaking Bulletin" },
-      { id: "oLZ2Se5xdKY", title: "भोपाल में ओबीसी आरक्षण को लेकर प्रदर्शन जारी | नियुक्तियों की मांग तेज", channel: "DoorDrasti News", spec: "Broadcast & Digital • Ground Report" },
-      { id: "TdtxGWtKVyw", title: "MP पंचायत चुनाव 2027: अप्रैल-मई में वोटिंग के संकेत", channel: "DoorDrasti News", spec: "Broadcast & Digital • State Election Desk" },
-      { id: "IgznZKmu7wE", title: "सिवनी में सहायक आयुक्त लालजीराम मीणा पर अभद्रता का आरोप", channel: "DoorDrasti News", spec: "Broadcast & Digital • News Package" }
+      { id: "xL4bVbk-WWQ", title: "37 Indian Ships Stuck — ₹2,000 का Cylinder!", channel: "The Global Blink", format: "Explainer" },
+      { id: "sCSk1TkwmVE", title: "Delhi की सफाई का सच क्या है?", channel: "The Global Blink", format: "Civic Deep-Dive" },
+      { id: "uNsRZjDkynY", title: "BRICS Pay kya hai?", channel: "The Global Blink", format: "Global Economy" },
+      { id: "yzOZDTrzDVw", title: "Nishant Kumar Ko Itni Badi Post Kyun Mili?", channel: "The Global Blink", format: "Political Analysis" },
+      { id: "h41FKGfaqMA", title: "Lakshmir Bhandar Scheme vs Corruption | 2026 में कौन जीतेगा?", channel: "The Global Blink", format: "Election Report" },
+      { id: "Ax6o19YsKmM", title: "Bihar Orchestra Culture का सबसे काला सच | Operation Red Light", channel: "The Sach Talks", format: "Documentary" },
+      { id: "vNh-wNAYQsA", title: "आखिर क्यों झुके मोदी? | 12 घंटे में बदल गया पूरा खेल!", channel: "The Sach Talks", format: "Commentary" },
+      { id: "VczDS1zizsY", title: "उज्जैन में आसाराम बापू की तबीयत बिगड़ी, पंचकर्म उपचार टला", channel: "DoorDrasti News", format: "News Bulletin" },
+      { id: "oLZ2Se5xdKY", title: "भोपाल में ओबीसी आरक्षण को लेकर प्रदर्शन जारी | नियुक्तियों की मांग तेज", channel: "DoorDrasti News", format: "Ground Report" },
+      { id: "TdtxGWtKVyw", title: "MP पंचायत चुनाव 2027: अप्रैल-मई में वोटिंग के संकेत", channel: "DoorDrasti News", format: "State Desk" },
+      { id: "IgznZKmu7wE", title: "सिवनी में सहायक आयुक्त लालजीराम मीणा पर अभद्रता का आरोप", channel: "DoorDrasti News", format: "News Package" }
     ];
 
     const V916_ITEMS = [
-      // Top 5 Viral Shorts (242K+ Combined Views)
-      { kind: "YouTube Shorts", mode: "short", id: "SaYTccgapG8", stat: "🔥 82K+ Views", handle: "@DoorDrastiNewsmp • #1 Viral", title: "उज्जैन में नागचंद्रेश्वर मंदिर के दरवाजे खुले | नाग पंचमी" },
+      // Top 5 Viral Shorts (Native 1080×1920 oar2.jpg Vertical Covers!)
+      { kind: "YouTube Shorts", mode: "short", id: "SaYTccgapG8", stat: "🔥 82K+ Views", handle: "@DoorDrastiNewsmp • #1 Popular", title: "उज्जैन में नागचंद्रेश्वर मंदिर के दरवाजे खुले | नाग पंचमी" },
       { kind: "YouTube Shorts", mode: "short", id: "o1J6nBg0JXo", stat: "🔥 48K+ Views", handle: "@DoorDrastiNewsmp • Viral Short", title: "Boeing 777 Tail Strike During Takeoff! Viral Video" },
       { kind: "YouTube Shorts", mode: "short", id: "rMs24TQ8iz4", stat: "🔥 39K+ Views", handle: "@DoorDrastiNewsmp • Viral Short", title: "असम में राजधानी एक्सप्रेस और हाथियों की टक्कर टली" },
       { kind: "YouTube Shorts", mode: "short", id: "ZfeKTTMfERE", stat: "🔥 39K+ Views", handle: "@DoorDrastiNewsmp • Viral Short", title: "Nagda Police Station extends Independence Day wishes" },
       { kind: "YouTube Shorts", mode: "short", id: "-D79bbJkw4k", stat: "🔥 34K+ Views", handle: "@DoorDrastiNewsmp • Viral Short", title: "लोहागढ़ किले पर 'सिया पॉइंट' का सनसनी" },
-      // 7 School Instagram Reels (1,422+ Likes)
-      { kind: "Instagram Reels", mode: "reel", id: "DPfbHpQCLs1", stat: "♥ 368 · 💬 24", handle: "@vikalp_rajoria_ • Oct 2025", title: "Special Gratitude Feature — माननीय कृषि मंत्री श्री शिवराज सिंह चौहान जी", art: 0 },
-      { kind: "Instagram Reels", mode: "reel", id: "DcGGD3vNZtn", stat: "♥ 339 · 💬 6", handle: "@the_pratinav_school • Aug 2026", title: "Celebrating Freedom, Unity & Pride — Independence Day Reel", art: 1 },
-      { kind: "Instagram Reels", mode: "reel", id: "DbsRfnjNCOx", stat: "♥ 194 · 💬 1", handle: "@the_pratinav_school • Aug 2026", title: "Career Counselling Session — Shweta Khanna Bhandral Ma'am", art: 2 },
-      { kind: "Instagram Reels", mode: "reel", id: "DcBqOIxybnY", stat: "♥ 187 · 💬 1", handle: "@the_pratinav_school • Aug 2026", title: "New Campus Inauguration & 15 August Ceremony, Ratibad Bhopal", art: 3 },
-      { kind: "Instagram Reels", mode: "reel", id: "DW1bU_PEtjF", stat: "♥ 123 · 💬 1", handle: "@the_pratinav_school • Apr 2026", title: "PTM Day — Strong Connection Between Parents & Teachers", art: 1 },
-      { kind: "Instagram Reels", mode: "reel", id: "DUpB7QQCHOk", stat: "♥ 118 likes", handle: "@vikalp_rajoria_ • Feb 2026", title: "Featured Social Outreach & Campaign Highlight Reel", art: 0 },
-      { kind: "Instagram Reels", mode: "reel", id: "DPvCfWyCIfE", stat: "♥ 93 likes", handle: "@vikalp_rajoria_ • Oct 2025", title: "द प्रतिनव स्कूल पी.टी.एम. डे — सर्वांगीण विकास की दिशा में एक और कदम", art: 2 }
+      // 7 School Instagram Reels (Real Saved Cover Photos in /reels/*.jpg!)
+      { kind: "Instagram Reels", mode: "reel", id: "DPfbHpQCLs1", stat: "♥ 368 Likes", handle: "@vikalp_rajoria_ • Oct 2025", title: "Special Gratitude Feature — माननीय कृषि मंत्री श्री शिवराज सिंह चौहान जी" },
+      { kind: "Instagram Reels", mode: "reel", id: "DcGGD3vNZtn", stat: "♥ 339 Likes", handle: "@the_pratinav_school • Aug 2026", title: "Celebrating Freedom, Unity & Pride — Independence Day Reel" },
+      { kind: "Instagram Reels", mode: "reel", id: "DbsRfnjNCOx", stat: "♥ 194 Likes", handle: "@the_pratinav_school • Aug 2026", title: "Career Counselling Session — Shweta Khanna Bhandral Ma'am" },
+      { kind: "Instagram Reels", mode: "reel", id: "DcBqOIxybnY", stat: "♥ 187 Likes", handle: "@the_pratinav_school • Aug 2026", title: "New Campus Inauguration & 15 August Ceremony, Ratibad Bhopal" },
+      { kind: "Instagram Reels", mode: "reel", id: "DW1bU_PEtjF", stat: "♥ 123 Likes", handle: "@the_pratinav_school • Apr 2026", title: "PTM Day — Strong Connection Between Parents & Teachers" },
+      { kind: "Instagram Reels", mode: "reel", id: "DUpB7QQCHOk", stat: "♥ 118 Likes", handle: "@vikalp_rajoria_ • Feb 2026", title: "Featured Social Outreach & Campaign Highlight Reel" },
+      { kind: "Instagram Reels", mode: "reel", id: "DPvCfWyCIfE", stat: "♥ 93 Likes", handle: "@vikalp_rajoria_ • Oct 2025", title: "द प्रतिनव स्कूल पी.टी.एम. डे — सर्वांगीण विकास की दिशा में एक और कदम" }
     ];
 
     function esc(s) {
@@ -2862,7 +2916,7 @@
       t.textContent = msg;
       t.classList.add("show");
       clearTimeout(showToast._t);
-      showToast._t = setTimeout(() => t.classList.remove("show"), 2300);
+      showToast._t = setTimeout(() => t.classList.remove("show"), 2200);
     }
 
     // Theme Switch
@@ -2875,7 +2929,7 @@
       showToast(next === "bright" ? "Bright Editorial Mode" : "Studio Dark Mode");
     });
 
-    // Studio Monitor Waveform + Auto-Scrubbing + Clip Controls
+    // Studio Monitor Waveform + 100% Synchronized Playhead
     const wf = document.getElementById("tl-waveform");
     [38,72,52,92,62,40,86,94,56,46,82,66,38,88,74,50,92,64,44,80,86,48,70,90,54,42,78,84,58,74,42,88,64,52,82,60].forEach(h => {
       const b = document.createElement("span");
@@ -2884,13 +2938,15 @@
       wf.appendChild(b);
     });
 
-    let clipIdx = 0;
-    let playPos = 12;
+    let clipIdx = -1;
+    let playPos = 10;
     let scrubbing = true;
     let frames = 0;
 
-    function selectMonitorClip(idx) {
-      clipIdx = (idx + MONITOR_CLIPS.length) % MONITOR_CLIPS.length;
+    function applyMonitorClip(idx) {
+      const normalized = (idx + MONITOR_CLIPS.length) % MONITOR_CLIPS.length;
+      if (normalized === clipIdx) return;
+      clipIdx = normalized;
       const c = MONITOR_CLIPS[clipIdx];
       const scr = document.getElementById("mon-screen");
       const img = document.getElementById("mon-img");
@@ -2902,21 +2958,30 @@
       document.getElementById("mon-title").textContent = c.title;
       document.getElementById("mon-seq-name").textContent = c.seq;
       scr.dataset.play = c.id;
-      scr.dataset.mode = c.mode;
+      scr.dataset.mode = "video";
       scr.dataset.title = c.title;
-      scr.dataset.url = c.mode === "short" ? `https://www.youtube.com/shorts/${c.id}` : `https://youtu.be/${c.id}`;
+      scr.dataset.url = `https://youtu.be/${c.id}`;
 
-      document.querySelectorAll(".tl-clip").forEach(el => {
+      document.querySelectorAll("#mon-timeline .tl-row:first-of-type .tl-clip").forEach(el => {
         el.classList.toggle("active", Number(el.dataset.cidx) === clipIdx);
       });
     }
 
+    function jumpToClip(idx) {
+      const target = (idx + MONITOR_CLIPS.length) % MONITOR_CLIPS.length;
+      playPos = MONITOR_CLIPS[target].pos;
+      document.getElementById("tl-playhead").style.left = playPos + "%";
+      applyMonitorClip(target);
+    }
+
+    applyMonitorClip(0);
+
     document.getElementById("mon-timeline").addEventListener("click", e => {
       const cl = e.target.closest(".tl-clip");
-      if (cl) selectMonitorClip(Number(cl.dataset.cidx || 0));
+      if (cl) jumpToClip(Number(cl.dataset.cidx || 0));
     });
-    document.getElementById("prev-clip-btn").addEventListener("click", () => selectMonitorClip(clipIdx - 1));
-    document.getElementById("next-clip-btn").addEventListener("click", () => selectMonitorClip(clipIdx + 1));
+    document.getElementById("prev-clip-btn").addEventListener("click", () => jumpToClip(clipIdx - 1));
+    document.getElementById("next-clip-btn").addEventListener("click", () => jumpToClip(clipIdx + 1));
     document.getElementById("scrub-toggle").addEventListener("click", e => {
       scrubbing = !scrubbing;
       e.currentTarget.textContent = scrubbing ? "⏸ AUTO-SCRUB" : "▶ PAUSED";
@@ -2927,18 +2992,23 @@
 
     setInterval(() => {
       const ist = new Date().toLocaleTimeString("en-IN", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit", hour12: true });
-      document.getElementById("ist-clock").textContent = `BHOPAL • ${ist.toUpperCase()}`;
+      const clk = document.getElementById("ist-clock");
+      if (clk) clk.textContent = `BHOPAL • ${ist.toUpperCase()}`;
 
       if (!scrubbing) return;
       frames = (frames + 3) % 60;
-      playPos += 0.55;
-      if (playPos > 94) {
-        playPos = 10;
-        selectMonitorClip(clipIdx + 1);
+      playPos += 0.35;
+      if (playPos > 95) {
+        playPos = 8;
         pipeStep = (pipeStep + 1) % pipeTiles.length;
         pipeTiles.forEach((t, i) => t.classList.toggle("active-pipe", i === pipeStep));
       }
       document.getElementById("tl-playhead").style.left = playPos + "%";
+
+      // Keep active clip 100% synced with playhead position across 5 equal zones (8%..95%)
+      const zoneIdx = Math.min(4, Math.max(0, Math.floor(((playPos - 8) / 87.5) * 5)));
+      applyMonitorClip(zoneIdx);
+
       const secs = Math.floor((playPos / 100) * 235);
       const mm = String(Math.floor(secs / 60)).padStart(2, "0");
       const ss = String(secs % 60).padStart(2, "0");
@@ -2946,10 +3016,10 @@
       document.getElementById("mon-tc").textContent = `00:${mm}:${ss}:${ff}`;
     }, 120);
 
-    // Render 16:9 YouTube Master Cuts
+    // Render 16:9 YouTube Master Cuts (Unobstructed Thumbnails + 12th Archive Card in All View)
     function renderYT(cat = "All") {
       const list = cat === "All" ? YT_VIDEOS : YT_VIDEOS.filter(v => v.channel === cat);
-      document.getElementById("yt-grid").innerHTML = list.map(v => {
+      const cardsHtml = list.map(v => {
         const url = `https://youtu.be/${v.id}`;
         return `
           <article class="yt-card">
@@ -2962,11 +3032,13 @@
                   <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 21 12 7 20 7 4"/></svg>
                 </div>
               </div>
-              <span class="yt-ch-tag">${esc(v.channel)}</span>
             </div>
             <div class="yt-content">
+              <div class="yt-eyebrow">
+                <span class="yt-ch-pill">${esc(v.channel)}</span>
+                <span class="yt-format">${esc(v.format)}</span>
+              </div>
               <h3 class="yt-title">${esc(v.title)}</h3>
-              <div class="yt-spec">${esc(v.spec)}</div>
               <div class="yt-actions">
                 <button type="button" class="btn-inline-play" data-play="${v.id}" data-mode="video" data-title="${esc(v.title)}" data-url="${url}">▶ PLAY CUT</button>
                 <a class="ext-mono" href="${url}" target="_blank" rel="noopener noreferrer">YOUTUBE ↗</a>
@@ -2975,6 +3047,21 @@
           </article>
         `;
       }).join("");
+
+      const archiveCard = cat === "All" ? `
+        <article class="yt-archive-card">
+          <div>
+            <span style="font-family:var(--font-mono);font-size:0.68rem;font-weight:700;color:#a5b4fc;letter-spacing:0.08em;">MORE LIVE BROADCAST WORK</span>
+            <h3 style="font-family:var(--font-display);font-size:2.1rem;line-height:0.98;margin:12px 0 10px;">EXPLORE FULL CHANNEL ARCHIVE</h3>
+            <p style="font-size:0.88rem;color:#cbd5e1;line-height:1.6;">Watch daily news bulletins, election packages, and 250+ short-form updates published on DoorDrasti News.</p>
+          </div>
+          <div style="padding-top:16px;border-top:1px solid rgba(255,255,255,0.14);display:flex;align-items:center;justify-content:space-between;">
+            <a href="https://www.youtube.com/@DoorDrastiNewsmp/shorts" target="_blank" rel="noopener noreferrer" style="font-family:var(--font-mono);font-size:0.75rem;font-weight:700;color:#6ee7b7;">OPEN YOUTUBE CHANNEL ↗</a>
+          </div>
+        </article>
+      ` : "";
+
+      document.getElementById("yt-grid").innerHTML = cardsHtml + archiveCard;
     }
 
     function initYTFilters() {
@@ -3005,34 +3092,39 @@
       });
     });
 
-    // Render 9:16 Viral Shorts & Reels
+    // Render 9:16 Viral Shorts & Reels (Real Full-HD Shorts + Real Saved IG Reel Covers!)
     function renderV916(cat = "All") {
       const list = cat === "All" ? V916_ITEMS : V916_ITEMS.filter(x => x.kind === cat);
       document.getElementById("v916-grid").innerHTML = list.map(v => {
         const isShort = v.mode === "short";
         const url = isShort ? `https://www.youtube.com/shorts/${v.id}` : `https://www.instagram.com/reel/${v.id}/`;
-        const bg = isShort
-          ? `<img src="https://img.youtube.com/vi/${v.id}/hqdefault.jpg" alt="${esc(v.title)}" loading="lazy" />`
-          : `<div class="ig-art-${v.art || 0}"></div>`;
+        const imgTag = isShort
+          ? `<img src="https://i.ytimg.com/vi/${v.id}/oar2.jpg"
+                  onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.id}/frame0.jpg';"
+                  alt="${esc(v.title)}" loading="lazy" />`
+          : `<img src="reels/${v.id}.jpg"
+                  onerror="this.style.display='none';"
+                  alt="${esc(v.title)}" loading="lazy" />`;
+
         return `
-          <article class="v916-card" data-play="${v.id}" data-mode="${v.mode}" data-title="${esc(v.title)}" data-url="${url}">
-            ${bg}
-            <div class="v916-hud">
-              <div class="v916-top">
+          <article class="v916-card">
+            <div class="v916-cover" data-play="${v.id}" data-mode="${v.mode}" data-title="${esc(v.title)}" data-url="${url}">
+              ${imgTag}
+              <div class="v916-badges">
                 <span class="${isShort ? "badge-yt-short" : "badge-ig-reel"}">${isShort ? "VIRAL SHORT" : "IG REEL"}</span>
                 <span class="badge-views">${esc(v.stat)}</span>
               </div>
-              <div>
-                <div class="v916-handle">${esc(v.handle)}</div>
-                <h3 class="v916-title">${esc(v.title)}</h3>
-                <div class="v916-foot">
-                  <span>▶ WATCH</span>
-                  <a href="${url}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">${isShort ? "YOUTUBE ↗" : "INSTAGRAM ↗"}</a>
-                </div>
+              <div class="v916-play" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 21 12 7 20 7 4"/></svg>
               </div>
             </div>
-            <div class="v916-play" aria-hidden="true">
-              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 21 12 7 20 7 4"/></svg>
+            <div class="v916-info">
+              <div class="v916-handle">${esc(v.handle)}</div>
+              <h3 class="v916-title">${esc(v.title)}</h3>
+              <div class="v916-foot">
+                <button type="button" class="btn-inline-play" style="font-size:0.69rem;" data-play="${v.id}" data-mode="${v.mode}" data-title="${esc(v.title)}" data-url="${url}">▶ WATCH</button>
+                <a class="ext-mono" style="font-size:0.68rem;" href="${url}" target="_blank" rel="noopener noreferrer">${isShort ? "YOUTUBE ↗" : "INSTAGRAM ↗"}</a>
+              </div>
             </div>
           </article>
         `;
@@ -3067,11 +3159,11 @@
       document.getElementById("mm-ext").href = url;
       win.classList.toggle("vertical", mode === "short" || mode === "reel");
       if (mode === "reel") {
-        document.getElementById("mm-note").textContent = "TAP 'OPEN ORIGINAL ↗' IF INSTAGRAM EMBED IS RESTRICTED";
+        document.getElementById("mm-note").textContent = "TAP 'OPEN ON APP ↗' FOR FULL INSTAGRAM AUDIO";
         frame.innerHTML = `<iframe src="https://www.instagram.com/reel/${id}/embed/" allowtransparency="true" allowfullscreen scrolling="no"></iframe>`;
       } else {
         document.getElementById("mm-note").textContent = "PRESS ESC TO CLOSE";
-        frame.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+        frame.innerHTML = `<iframe src="https://www.youtube.com/embed/${id}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
       }
       modal.classList.add("open");
     }
@@ -3149,13 +3241,6 @@
       else secs.forEach(s => { if (window.scrollY >= s.offsetTop - 130) cur = s.id; });
       links.forEach(a => a.classList.toggle("active", a.getAttribute("href") === `#${cur}`));
     }, { passive: true });
-
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(en => {
-        if (en.isIntersecting) { en.target.classList.add("visible"); io.unobserve(en.target); }
-      });
-    }, { threshold: 0.08 });
-    document.querySelectorAll(".reveal").forEach(el => io.observe(el));
 
     initYTFilters();
     renderYT();
